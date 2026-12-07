@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+export HELM_REPOSITORY_CONFIG="$(pwd)/.helm/repositories.yaml"
+export HELM_REPOSITORY_CACHE="$(pwd)/.helm/cache"
+helm repo add weaviate https://weaviate.github.io/weaviate-helm
+helm repo update
+helm show values weaviate/weaviate > values.yaml
+
+unset HELM_REPOSITORY_CONFIG
+unset HELM_REPOSITORY_CACHE

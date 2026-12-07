@@ -1,0 +1,1093 @@
+
+==> Audit <==
+┌─────────┬───────────────────┬──────────┬───────┬─────────┬─────────────────────┬─────────────────────┐
+│ COMMAND │       ARGS        │ PROFILE  │ USER  │ VERSION │     START TIME      │      END TIME       │
+├─────────┼───────────────────┼──────────┼───────┼─────────┼─────────────────────┼─────────────────────┤
+│ start   │                   │ minikube │ chris │ v1.38.1 │ 07 Dec 26 16:32 -00 │                     │
+│ start   │                   │ minikube │ chris │ v1.38.1 │ 07 Dec 26 16:34 -00 │                     │
+│ start   │                   │ minikube │ chris │ v1.38.1 │ 07 Dec 26 16:34 -00 │                     │
+│ start   │                   │ minikube │ chris │ v1.38.1 │ 07 Dec 26 16:35 -00 │                     │
+│ start   │                   │ minikube │ chris │ v1.38.1 │ 07 Dec 26 16:35 -00 │                     │
+│ start   │ --rootless        │ minikube │ chris │ v1.38.1 │ 07 Dec 26 16:35 -00 │                     │
+│ delete  │                   │ minikube │ chris │ v1.38.1 │ 07 Dec 26 16:41 -00 │ 07 Dec 26 16:41 -00 │
+│ start   │ --rootless        │ minikube │ chris │ v1.38.1 │ 07 Dec 26 16:41 -00 │                     │
+│ config  │ set rootless true │ minikube │ chris │ v1.38.1 │ 07 Dec 26 16:42 -00 │ 07 Dec 26 16:42 -00 │
+│ start   │                   │ minikube │ chris │ v1.38.1 │ 07 Dec 26 16:42 -00 │                     │
+│ delete  │                   │ minikube │ chris │ v1.38.1 │ 07 Dec 26 16:42 -00 │ 07 Dec 26 16:42 -00 │
+│ delete  │                   │ minikube │ chris │ v1.38.1 │ 07 Dec 26 16:42 -00 │ 07 Dec 26 16:42 -00 │
+│ start   │                   │ minikube │ chris │ v1.38.1 │ 07 Dec 26 16:42 -00 │                     │
+└─────────┴───────────────────┴──────────┴───────┴─────────┴─────────────────────┴─────────────────────┘
+
+
+==> Last Start <==
+Log file created at: 2026/12/07 16:42:53
+Running on machine: theseus
+Binary: Built with gc go1.27.3-X:nodwarf5 for linux/amd64
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I1207 16:42:53.670451  186011 out.go:360] Setting OutFile to fd 1 ...
+I1207 16:42:53.670576  186011 out.go:413] isatty.IsTerminal(1) = true
+I1207 16:42:53.670578  186011 out.go:374] Setting ErrFile to fd 2...
+I1207 16:42:53.670580  186011 out.go:413] isatty.IsTerminal(2) = true
+I1207 16:42:53.670672  186011 root.go:338] Updating PATH: /home/chris/.minikube/bin
+I1207 16:42:53.670902  186011 out.go:368] Setting JSON to false
+I1207 16:42:53.672300  186011 start.go:134] hostinfo: {"hostname":"theseus","uptime":33072,"bootTime":1796628701,"procs":963,"os":"linux","platform":"gentoo","platformFamily":"gentoo","platformVersion":"2.18","kernelVersion":"6.18.65-gentoo-dist","kernelArch":"x86_64","virtualizationSystem":"kvm","virtualizationRole":"host","hostId":"6eddc2aa-951e-514b-2517-7d7f6b06a38d"}
+I1207 16:42:53.672324  186011 start.go:144] virtualization: kvm host
+I1207 16:42:53.673659  186011 out.go:179] 😄  minikube v1.38.1 on Gentoo 2.18
+I1207 16:42:53.675500  186011 notify.go:220] Checking for updates...
+I1207 16:42:53.675877  186011 out.go:179]     ▪ MINIKUBE_ROOTLESS=true
+I1207 16:42:53.677191  186011 driver.go:422] Setting default libvirt URI to qemu:///system
+I1207 16:42:53.677197  186011 global.go:113] Querying for installed drivers using PATH=/home/chris/.minikube/bin:/home/chris/go/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/opt/bin:/usr/lib/llvm/23/bin:/usr/lib/llvm/22/bin
+I1207 16:42:53.677219  186011 global.go:134] vmware default: false priority: 5, state: {Installed:false Healthy:false Running:false NeedsImprovement:false Error:exec: "vmrun": executable file not found in $PATH Reason: Fix:Install vmrun Doc:https://minikube.sigs.k8s.io/docs/reference/drivers/vmware/ Version:}
+I1207 16:42:53.677249  186011 global.go:134] docker default: true priority: 9, state: {Installed:false Healthy:false Running:false NeedsImprovement:false Error:exec: "docker": executable file not found in $PATH Reason: Fix:Install Docker Doc:https://minikube.sigs.k8s.io/docs/drivers/docker/ Version:}
+I1207 16:42:53.679909  186011 global.go:134] none default: false priority: 4, state: {Installed:false Healthy:false Running:false NeedsImprovement:false Error:running the 'none' driver as a regular user requires sudo permissions Reason: Fix: Doc: Version:}
+I1207 16:42:53.709727  186011 podman.go:124] podman version: 6.1.4
+I1207 16:42:53.709737  186011 global.go:134] podman default: true priority: 7, state: {Installed:true Healthy:true Running:false NeedsImprovement:false Error:<nil> Reason: Fix: Doc: Version:}
+I1207 16:42:53.709880  186011 global.go:134] ssh default: false priority: 4, state: {Installed:true Healthy:true Running:false NeedsImprovement:false Error:<nil> Reason: Fix: Doc: Version:}
+I1207 16:42:53.709927  186011 global.go:134] kvm2 default: true priority: 8, state: {Installed:false Healthy:false Running:false NeedsImprovement:false Error:exec: "virsh": executable file not found in $PATH Reason: Fix:Install libvirt Doc:https://minikube.sigs.k8s.io/docs/reference/drivers/kvm2/ Version:}
+I1207 16:42:53.709963  186011 global.go:134] qemu2 default: true priority: 7, state: {Installed:false Healthy:false Running:false NeedsImprovement:false Error:exec: "qemu-system-x86_64": executable file not found in $PATH Reason: Fix:Install qemu-system Doc:https://minikube.sigs.k8s.io/docs/reference/drivers/qemu/ Version:}
+I1207 16:42:53.710058  186011 global.go:134] virtualbox default: true priority: 6, state: {Installed:false Healthy:false Running:false NeedsImprovement:false Error:unable to find VBoxManage in $PATH Reason: Fix:Install VirtualBox Doc:https://minikube.sigs.k8s.io/docs/reference/drivers/virtualbox/ Version:}
+I1207 16:42:53.710097  186011 driver.go:344] not recommending "ssh" due to default: false
+I1207 16:42:53.710108  186011 driver.go:379] Picked: podman
+I1207 16:42:53.710116  186011 driver.go:380] Alternatives: [ssh]
+I1207 16:42:53.710119  186011 driver.go:381] Rejects: [vmware docker none kvm2 qemu2 virtualbox]
+I1207 16:42:53.711869  186011 out.go:179] ✨  Automatically selected the podman driver
+I1207 16:42:53.713133  186011 start.go:310] selected driver: podman
+I1207 16:42:53.713140  186011 start.go:935] validating driver "podman" against <nil>
+I1207 16:42:53.713145  186011 start.go:946] status for podman: {Installed:true Healthy:true Running:false NeedsImprovement:false Error:<nil> Reason: Fix: Doc: Version:}
+I1207 16:42:53.713170  186011 cli_runner.go:164] Run: podman system info --format json
+I1207 16:42:53.857788  186011 info.go:288] podman info: {Host:{BuildahVersion:1.45.2 CgroupVersion:v2 Conmon:{Package:app-containers/conmon-2.2.1 Path:/usr/libexec/podman/conmon Version:conmon version 2.2.1, commit: } Distribution:{Distribution:'gentoo' Version:'2.18'} MemFree:20661153792 MemTotal:32774782976 OCIRuntime:{Name:crun Package:app-containers/crun-1.29.1-r1 Path:/usr/bin/crun Version:crun version 1.29.1
+commit: f0d911de5587342cfeb16473bf32ecdfeaf25957
+rundir: /run/user/1000/crun
+spec: 1.0.0
++SELINUX +APPARMOR +CAP +SECCOMP +EBPF +JSON_C} SwapFree:8589930496 SwapTotal:8589930496 Arch:amd64 Cpus:12 Eventlogger:file Hostname:theseus Kernel:6.18.65-gentoo-dist Os:linux Security:{Rootless:true} Uptime:9h 11m 12.00s (Approximately 0.38 days)} Registries:{Search:[ghcr.io docker.io]} Store:{ConfigFile: ContainerStore:{Number:0} GraphDriverName:overlay GraphOptions:{} GraphRoot:/home/chris/.local/share/containers/storage GraphStatus:{BackingFilesystem:xfs NativeOverlayDiff:true SupportsDType:true UsingMetacopy:false} ImageStore:{Number:2} RunRoot:/run/user/1000/containers VolumePath:/home/chris/.local/share/containers/storage/volumes}}
+W1207 16:42:53.857867  186011 out.go:285] ❗  Starting v1.39.0, minikube will default to "containerd" container runtime. See #21973 for more info.
+I1207 16:42:53.857880  186011 start_flags.go:332] no existing cluster config was found, will generate one from the flags 
+I1207 16:42:53.858481  186011 start_flags.go:416] Using suggested 7800MB memory alloc based on sys=31256MB, container=31256MB
+I1207 16:42:53.858550  186011 start_flags.go:1000] Wait components to verify : map[apiserver:true system_pods:true]
+I1207 16:42:53.860178  186011 out.go:179] 📌  Using rootless Podman driver
+I1207 16:42:53.861316  186011 cni.go:83] Creating CNI manager for ""
+I1207 16:42:53.861343  186011 cni.go:157] "podman" driver + "docker" container runtime found on kubernetes v1.24+, recommending bridge
+I1207 16:42:53.861346  186011 start_flags.go:341] Found "bridge CNI" CNI - setting NetworkPlugin=cni
+I1207 16:42:53.861371  186011 start.go:358] cluster config:
+{Name:minikube KeepContext:false EmbedCerts:false MinikubeISO: KicBaseImage:gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 Memory:7800 CPUs:2 DiskSize:20000 Driver:podman HyperkitVpnKitSock: HyperkitVSockPorts:[] DockerEnv:[] ContainerVolumeMounts:[] InsecureRegistry:[] RegistryMirror:[] HostOnlyCIDR:192.168.59.1/24 HypervVirtualSwitch: HypervUseExternalSwitch:false HypervExternalAdapter: KVMNetwork:default KVMQemuURI:qemu:///system KVMGPU:false KVMHidden:false KVMNUMACount:1 APIServerPort:8443 DockerOpt:[] DisableDriverMounts:false NFSShare:[] NFSSharesRoot:/nfsshares UUID: NoVTXCheck:false DNSProxy:false HostDNSResolver:true HostOnlyNicType:virtio NatNicType:virtio SSHIPAddress: SSHUser:root SSHKey: SSHPort:22 KubernetesConfig:{KubernetesVersion:v1.35.1 ClusterName:minikube Namespace:default APIServerHAVIP: APIServerName:minikubeCA APIServerNames:[] APIServerIPs:[] DNSDomain:cluster.local ContainerRuntime:docker CRISocket: NetworkPlugin:cni FeatureGates:KubeletInUserNamespace=true ServiceCIDR:10.96.0.0/12 ImageRepository: LoadBalancerStartIP: LoadBalancerEndIP: CustomIngressCert: RegistryAliases: ExtraOptions:[] ShouldLoadCachedImages:true EnableDefaultCNI:false CNI:} Nodes:[{Name: IP: Port:8443 KubernetesVersion:v1.35.1 ContainerRuntime:docker ControlPlane:true Worker:true}] Addons:map[] CustomAddonImages:map[] CustomAddonRegistries:map[] VerifyComponents:map[apiserver:true system_pods:true] StartHostTimeout:6m0s ScheduledStop:<nil> ExposedPorts:[] ListenAddress: Network: Subnet: MultiNodeRequested:false ExtraDisks:0 CertExpiration:26280h0m0s MountString: Mount9PVersion:9p2000.L MountGID:docker MountIP: MountMSize:262144 MountOptions:[] MountPort:0 MountType:9p MountUID:docker BinaryMirror: DisableOptimizations:false DisableMetrics:false DisableCoreDNSLog:false CustomQemuFirmwarePath: SocketVMnetClientPath: SocketVMnetPath: StaticIP: SSHAuthSock: SSHAgentPID:0 GPUs: AutoPauseInterval:1m0s Rosetta:false}
+I1207 16:42:53.862648  186011 out.go:179] 👍  Starting "minikube" primary control-plane node in "minikube" cluster
+I1207 16:42:53.864440  186011 cache.go:135] Beginning downloading kic base image for podman with docker
+I1207 16:42:53.865605  186011 out.go:179] 🚜  Pulling base image v0.0.50 ...
+I1207 16:42:53.867409  186011 preload.go:187] Checking if preload exists for k8s version v1.35.1 and runtime docker
+I1207 16:42:53.867421  186011 preload.go:202] Found local preload: /home/chris/.minikube/cache/preloaded-tarball/preloaded-images-k8s-v18-v1.35.1-docker-overlay2-amd64.tar.lz4
+I1207 16:42:53.867423  186011 cache.go:66] Caching tarball of preloaded images
+I1207 16:42:53.867460  186011 preload.go:250] Found /home/chris/.minikube/cache/preloaded-tarball/preloaded-images-k8s-v18-v1.35.1-docker-overlay2-amd64.tar.lz4 in cache, skipping download
+I1207 16:42:53.867454  186011 cache.go:164] Downloading gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 to local cache
+I1207 16:42:53.867464  186011 cache.go:69] Finished verifying existence of preloaded tar for v1.35.1 on docker
+I1207 16:42:53.867540  186011 image.go:66] Checking for gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 in local cache directory
+I1207 16:42:53.867545  186011 image.go:69] Found gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 in local cache directory, skipping pull
+I1207 16:42:53.867547  186011 image.go:138] gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 exists in cache, skipping pull
+I1207 16:42:53.867552  186011 cache.go:167] successfully saved gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 as a tarball
+I1207 16:42:53.867618  186011 profile.go:143] Saving config to /home/chris/.minikube/profiles/minikube/config.json ...
+I1207 16:42:53.867628  186011 lock.go:61] WriteFile acquiring /home/chris/.minikube/profiles/minikube/config.json: {Name:mk450fd4eda337c7ddd64ef0cf55f5d70f3fb5cb Timeout:1m0s Delay:500ms}
+E1207 16:42:53.867688  186011 cache.go:239] Error downloading kic artifacts:  not yet implemented, see issue #8426
+I1207 16:42:53.867694  186011 cache.go:244] Successfully downloaded all kic artifacts
+I1207 16:42:53.867702  186011 start.go:359] acquireMachinesLock for minikube: {Name:mkb3d1d1e6c6d69230ffb485ab31510596c80edc Timeout:10m0s Delay:500ms}
+I1207 16:42:53.867718  186011 start.go:363] duration metric: took 8.01µs to acquireMachinesLock for "minikube"
+I1207 16:42:53.867724  186011 start.go:92] Provisioning new machine with config: &{Name:minikube KeepContext:false EmbedCerts:false MinikubeISO: KicBaseImage:gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 Memory:7800 CPUs:2 DiskSize:20000 Driver:podman HyperkitVpnKitSock: HyperkitVSockPorts:[] DockerEnv:[] ContainerVolumeMounts:[] InsecureRegistry:[] RegistryMirror:[] HostOnlyCIDR:192.168.59.1/24 HypervVirtualSwitch: HypervUseExternalSwitch:false HypervExternalAdapter: KVMNetwork:default KVMQemuURI:qemu:///system KVMGPU:false KVMHidden:false KVMNUMACount:1 APIServerPort:8443 DockerOpt:[] DisableDriverMounts:false NFSShare:[] NFSSharesRoot:/nfsshares UUID: NoVTXCheck:false DNSProxy:false HostDNSResolver:true HostOnlyNicType:virtio NatNicType:virtio SSHIPAddress: SSHUser:root SSHKey: SSHPort:22 KubernetesConfig:{KubernetesVersion:v1.35.1 ClusterName:minikube Namespace:default APIServerHAVIP: APIServerName:minikubeCA APIServerNames:[] APIServerIPs:[] DNSDomain:cluster.local ContainerRuntime:docker CRISocket: NetworkPlugin:cni FeatureGates:KubeletInUserNamespace=true ServiceCIDR:10.96.0.0/12 ImageRepository: LoadBalancerStartIP: LoadBalancerEndIP: CustomIngressCert: RegistryAliases: ExtraOptions:[] ShouldLoadCachedImages:true EnableDefaultCNI:false CNI:} Nodes:[{Name: IP: Port:8443 KubernetesVersion:v1.35.1 ContainerRuntime:docker ControlPlane:true Worker:true}] Addons:map[] CustomAddonImages:map[] CustomAddonRegistries:map[] VerifyComponents:map[apiserver:true system_pods:true] StartHostTimeout:6m0s ScheduledStop:<nil> ExposedPorts:[] ListenAddress: Network: Subnet: MultiNodeRequested:false ExtraDisks:0 CertExpiration:26280h0m0s MountString: Mount9PVersion:9p2000.L MountGID:docker MountIP: MountMSize:262144 MountOptions:[] MountPort:0 MountType:9p MountUID:docker BinaryMirror: DisableOptimizations:false DisableMetrics:false DisableCoreDNSLog:false CustomQemuFirmwarePath: SocketVMnetClientPath: SocketVMnetPath: StaticIP: SSHAuthSock: SSHAgentPID:0 GPUs: AutoPauseInterval:1m0s Rosetta:false} &{Name: IP: Port:8443 KubernetesVersion:v1.35.1 ContainerRuntime:docker ControlPlane:true Worker:true}
+I1207 16:42:53.867743  186011 start.go:124] createHost starting for "" (driver="podman")
+I1207 16:42:53.868975  186011 out.go:252] 🔥  Creating podman container (CPUs=2, Memory=7800MB) ...
+I1207 16:42:53.869058  186011 start.go:158] libmachine.API.Create for "minikube" (driver="podman")
+I1207 16:42:53.869072  186011 client.go:173] LocalClient.Create starting
+I1207 16:42:53.869099  186011 main.go:144] libmachine: Reading certificate data from /home/chris/.minikube/certs/ca.pem
+I1207 16:42:53.869111  186011 main.go:144] libmachine: Decoding PEM data...
+I1207 16:42:53.869118  186011 main.go:144] libmachine: Parsing certificate...
+I1207 16:42:53.869154  186011 main.go:144] libmachine: Reading certificate data from /home/chris/.minikube/certs/cert.pem
+I1207 16:42:53.869164  186011 main.go:144] libmachine: Decoding PEM data...
+I1207 16:42:53.869168  186011 main.go:144] libmachine: Parsing certificate...
+I1207 16:42:53.869333  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:42:53.899167  186011 cli_runner.go:164] Run: podman network inspect minikube --format "{{range .}}{{if eq .Driver "bridge"}}{{(index .Subnets 0).Subnet}},{{(index .Subnets 0).Gateway}}{{end}}{{end}}"
+W1207 16:42:53.929974  186011 cli_runner.go:211] podman network inspect minikube --format "{{range .}}{{if eq .Driver "bridge"}}{{(index .Subnets 0).Subnet}},{{(index .Subnets 0).Gateway}}{{end}}{{end}}" returned with exit code 125
+I1207 16:42:53.930001  186011 network_create.go:285] running [podman network inspect minikube] to gather additional debugging logs...
+I1207 16:42:53.930008  186011 cli_runner.go:164] Run: podman network inspect minikube
+W1207 16:42:53.960808  186011 cli_runner.go:211] podman network inspect minikube returned with exit code 125
+I1207 16:42:53.960829  186011 network_create.go:288] error running [podman network inspect minikube]: podman network inspect minikube: exit status 125
+stdout:
+[]
+
+stderr:
+Error: network minikube: unable to find network with name or ID minikube: network not found
+I1207 16:42:53.960840  186011 network_create.go:290] output of [podman network inspect minikube]: -- stdout --
+[]
+
+-- /stdout --
+** stderr ** 
+Error: network minikube: unable to find network with name or ID minikube: network not found
+
+** /stderr **
+I1207 16:42:53.960877  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:42:53.990138  186011 cli_runner.go:164] Run: podman network inspect podman --format "{{range .}}{{if eq .Driver "bridge"}}{{(index .Subnets 0).Subnet}},{{(index .Subnets 0).Gateway}}{{end}}{{end}}"
+I1207 16:42:54.021308  186011 network.go:205] using free private subnet 192.168.49.0/24: &{IP:192.168.49.0 Netmask:255.255.255.0 Prefix:24 CIDR:192.168.49.0/24 Gateway:192.168.49.1 ClientMin:192.168.49.2 ClientMax:192.168.49.254 Broadcast:192.168.49.255 IsPrivate:true Interface:{IfaceName: IfaceIPv4: IfaceMTU:0 IfaceMAC:} reservation:0x169f858822e0}
+I1207 16:42:54.021322  186011 network_create.go:125] attempt to create podman network minikube 192.168.49.0/24 with gateway 192.168.49.1 and MTU of 0 ...
+I1207 16:42:54.021340  186011 cli_runner.go:164] Run: podman network create --driver=bridge --subnet=192.168.49.0/24 --gateway=192.168.49.1 --label=created_by.minikube.sigs.k8s.io=true --label=name.minikube.sigs.k8s.io=minikube minikube
+I1207 16:42:54.053831  186011 network_create.go:109] podman network minikube 192.168.49.0/24 created
+I1207 16:42:54.053843  186011 kic.go:120] calculated static IP "192.168.49.2" for the "minikube" container
+I1207 16:42:54.053878  186011 cli_runner.go:164] Run: podman ps -a --format {{.Names}}
+I1207 16:42:54.084630  186011 cli_runner.go:164] Run: podman volume create minikube --label name.minikube.sigs.k8s.io=minikube --label created_by.minikube.sigs.k8s.io=true
+I1207 16:42:54.118695  186011 oci.go:102] Successfully created a podman volume minikube
+I1207 16:42:54.118732  186011 cli_runner.go:164] Run: podman run --rm --name minikube-preload-sidecar --label created_by.minikube.sigs.k8s.io=true --label name.minikube.sigs.k8s.io=minikube --entrypoint /usr/bin/test -v minikube:/var gcr.io/k8s-minikube/kicbase:v0.0.50 -d /var/lib
+I1207 16:42:54.337450  186011 oci.go:106] Successfully prepared a podman volume minikube
+I1207 16:42:54.337486  186011 preload.go:187] Checking if preload exists for k8s version v1.35.1 and runtime docker
+I1207 16:42:54.337491  186011 kic.go:193] Starting extracting preloaded images to volume ...
+I1207 16:42:54.337539  186011 cli_runner.go:164] Run: podman run --rm --entrypoint /usr/bin/tar --security-opt label=disable -v /home/chris/.minikube/cache/preloaded-tarball/preloaded-images-k8s-v18-v1.35.1-docker-overlay2-amd64.tar.lz4:/preloaded.tar:ro -v minikube:/extractDir gcr.io/k8s-minikube/kicbase:v0.0.50 -I lz4 -xf /preloaded.tar -C /extractDir
+I1207 16:42:55.204608  186011 kic.go:202] duration metric: took 867.108887ms to extract preloaded images to volume ...
+W1207 16:42:55.204674  186011 cgroups_linux.go:77] Your kernel does not support swap limit capabilities or the cgroup is not mounted.
+W1207 16:42:55.204689  186011 oci.go:251] Your kernel does not support CPU cfs period/quota or the cgroup is not mounted.
+I1207 16:42:55.204718  186011 cli_runner.go:164] Run: podman info --format "'{{json .SecurityOptions}}'"
+W1207 16:42:55.341457  186011 cli_runner.go:211] podman info --format "'{{json .SecurityOptions}}'" returned with exit code 125
+I1207 16:42:55.341513  186011 cli_runner.go:164] Run: podman run -d -t --privileged --security-opt seccomp=unconfined --tmpfs /tmp --tmpfs /run -v /lib/modules:/lib/modules:ro --hostname minikube --name minikube --label created_by.minikube.sigs.k8s.io=true --label name.minikube.sigs.k8s.io=minikube --label role.minikube.sigs.k8s.io= --label mode.minikube.sigs.k8s.io=minikube --network minikube --ip 192.168.49.2 --volume minikube:/var:exec --memory=7800mb -e container=podman --expose 8443 --publish=127.0.0.1::8443 --publish=127.0.0.1::22 --publish=127.0.0.1::2376 --publish=127.0.0.1::5000 --publish=127.0.0.1::32443 gcr.io/k8s-minikube/kicbase:v0.0.50
+I1207 16:42:55.436961  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:42:55.469922  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Status}}
+I1207 16:42:55.510013  186011 retry.go:85] will retry after 0s: temporary error checking status for "minikube" : unknown state "minikube": %!w(<nil>)
+I1207 16:42:55.530184  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:42:56.120157  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:42:56.188605  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:42:56.289350  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:42:56.406501  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:42:56.512526  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:42:56.743356  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:42:57.043502  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:42:57.309702  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:42:58.032669  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:42:58.505845  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:42:59.256860  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:43:00.963187  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:43:04.593164  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:43:04.628654  186011 retry.go:85] will retry after 3.8s: temporary error created container "minikube" is not running yet
+I1207 16:43:08.405009  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:43:08.440976  186011 retry.go:85] will retry after 4.1s: temporary error created container "minikube" is not running yet
+I1207 16:43:12.518945  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:43:12.554264  186011 retry.go:85] will retry after 7.2s: temporary error created container "minikube" is not running yet
+I1207 16:43:19.774483  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Running}}
+I1207 16:43:19.810009  186011 cli_runner.go:164] Run: podman inspect minikube
+I1207 16:43:19.844799  186011 errors.go:84] Postmortem inspect ("podman inspect minikube"): -- stdout --
+[
+     {
+          "Id": "47a3d30c630924a61ab6ec28c0f31d192cfa86d2a4005e47dcaa2bdff832fa95",
+          "Created": "2026-12-07T16:42:55.373598029Z",
+          "Path": "/usr/local/bin/entrypoint",
+          "Args": [
+               "/sbin/init"
+          ],
+          "State": {
+               "OciVersion": "1.3.0",
+               "Status": "exited",
+               "Running": false,
+               "Paused": false,
+               "Restarting": false,
+               "OOMKilled": false,
+               "Dead": false,
+               "Pid": 0,
+               "ExitCode": 255,
+               "Error": "",
+               "StartedAt": "2026-12-07T16:42:55.431801501Z",
+               "FinishedAt": "2026-12-07T16:42:55.48311721Z",
+               "CheckpointedAt": "0001-01-01T00:00:00Z",
+               "RestoredAt": "0001-01-01T00:00:00Z"
+          },
+          "Image": "6da180ef503521d949b5af62b35f07787e21d59c973407d7b894d546d015cf79",
+          "ImageDigest": "sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93",
+          "ImageName": "gcr.io/k8s-minikube/kicbase:v0.0.50",
+          "Rootfs": "",
+          "Pod": "",
+          "ResolvConfPath": "/run/user/1000/containers/overlay-containers/47a3d30c630924a61ab6ec28c0f31d192cfa86d2a4005e47dcaa2bdff832fa95/userdata/resolv.conf",
+          "HostnamePath": "/run/user/1000/containers/overlay-containers/47a3d30c630924a61ab6ec28c0f31d192cfa86d2a4005e47dcaa2bdff832fa95/userdata/hostname",
+          "HostsPath": "/run/user/1000/containers/overlay-containers/47a3d30c630924a61ab6ec28c0f31d192cfa86d2a4005e47dcaa2bdff832fa95/userdata/hosts",
+          "StaticDir": "/home/chris/.local/share/containers/storage/overlay-containers/47a3d30c630924a61ab6ec28c0f31d192cfa86d2a4005e47dcaa2bdff832fa95/userdata",
+          "OCIConfigPath": "/home/chris/.local/share/containers/storage/overlay-containers/47a3d30c630924a61ab6ec28c0f31d192cfa86d2a4005e47dcaa2bdff832fa95/userdata/config.json",
+          "OCIRuntime": "crun",
+          "ConmonPidFile": "/run/user/1000/containers/overlay-containers/47a3d30c630924a61ab6ec28c0f31d192cfa86d2a4005e47dcaa2bdff832fa95/userdata/conmon.pid",
+          "PidFile": "/run/user/1000/containers/overlay-containers/47a3d30c630924a61ab6ec28c0f31d192cfa86d2a4005e47dcaa2bdff832fa95/userdata/pidfile",
+          "Name": "minikube",
+          "RestartCount": 0,
+          "Driver": "overlay",
+          "MountLabel": "",
+          "ProcessLabel": "",
+          "AppArmorProfile": "",
+          "EffectiveCaps": [
+               "CAP_AUDIT_CONTROL",
+               "CAP_AUDIT_READ",
+               "CAP_AUDIT_WRITE",
+               "CAP_BLOCK_SUSPEND",
+               "CAP_BPF",
+               "CAP_CHECKPOINT_RESTORE",
+               "CAP_CHOWN",
+               "CAP_DAC_OVERRIDE",
+               "CAP_DAC_READ_SEARCH",
+               "CAP_FOWNER",
+               "CAP_FSETID",
+               "CAP_IPC_LOCK",
+               "CAP_IPC_OWNER",
+               "CAP_KILL",
+               "CAP_LEASE",
+               "CAP_LINUX_IMMUTABLE",
+               "CAP_MAC_ADMIN",
+               "CAP_MAC_OVERRIDE",
+               "CAP_MKNOD",
+               "CAP_NET_ADMIN",
+               "CAP_NET_BIND_SERVICE",
+               "CAP_NET_BROADCAST",
+               "CAP_NET_RAW",
+               "CAP_PERFMON",
+               "CAP_SETFCAP",
+               "CAP_SETGID",
+               "CAP_SETPCAP",
+               "CAP_SETUID",
+               "CAP_SYSLOG",
+               "CAP_SYS_ADMIN",
+               "CAP_SYS_BOOT",
+               "CAP_SYS_CHROOT",
+               "CAP_SYS_MODULE",
+               "CAP_SYS_NICE",
+               "CAP_SYS_PACCT",
+               "CAP_SYS_PTRACE",
+               "CAP_SYS_RAWIO",
+               "CAP_SYS_RESOURCE",
+               "CAP_SYS_TIME",
+               "CAP_SYS_TTY_CONFIG",
+               "CAP_WAKE_ALARM"
+          ],
+          "BoundingCaps": [
+               "CAP_AUDIT_CONTROL",
+               "CAP_AUDIT_READ",
+               "CAP_AUDIT_WRITE",
+               "CAP_BLOCK_SUSPEND",
+               "CAP_BPF",
+               "CAP_CHECKPOINT_RESTORE",
+               "CAP_CHOWN",
+               "CAP_DAC_OVERRIDE",
+               "CAP_DAC_READ_SEARCH",
+               "CAP_FOWNER",
+               "CAP_FSETID",
+               "CAP_IPC_LOCK",
+               "CAP_IPC_OWNER",
+               "CAP_KILL",
+               "CAP_LEASE",
+               "CAP_LINUX_IMMUTABLE",
+               "CAP_MAC_ADMIN",
+               "CAP_MAC_OVERRIDE",
+               "CAP_MKNOD",
+               "CAP_NET_ADMIN",
+               "CAP_NET_BIND_SERVICE",
+               "CAP_NET_BROADCAST",
+               "CAP_NET_RAW",
+               "CAP_PERFMON",
+               "CAP_SETFCAP",
+               "CAP_SETGID",
+               "CAP_SETPCAP",
+               "CAP_SETUID",
+               "CAP_SYSLOG",
+               "CAP_SYS_ADMIN",
+               "CAP_SYS_BOOT",
+               "CAP_SYS_CHROOT",
+               "CAP_SYS_MODULE",
+               "CAP_SYS_NICE",
+               "CAP_SYS_PACCT",
+               "CAP_SYS_PTRACE",
+               "CAP_SYS_RAWIO",
+               "CAP_SYS_RESOURCE",
+               "CAP_SYS_TIME",
+               "CAP_SYS_TTY_CONFIG",
+               "CAP_WAKE_ALARM"
+          ],
+          "ExecIDs": [],
+          "GraphDriver": {
+               "Name": "overlay",
+               "Data": {
+                    "LowerDir": "/home/chris/.local/share/containers/storage/overlay/683d3cd1a8d5353f0a23ee1974122487306fdb39da3e0f5b0c4a1dff0ff36ae6/diff",
+                    "UpperDir": "/home/chris/.local/share/containers/storage/overlay/7d3325221172f3c6f61b72badf530286e71f6f823c35ac1a659a0e8fb9fee7f7/diff",
+                    "WorkDir": "/home/chris/.local/share/containers/storage/overlay/7d3325221172f3c6f61b72badf530286e71f6f823c35ac1a659a0e8fb9fee7f7/work"
+               }
+          },
+          "Mounts": [
+               {
+                    "Type": "volume",
+                    "Name": "minikube",
+                    "Source": "/home/chris/.local/share/containers/storage/volumes/minikube/_data",
+                    "Destination": "/var",
+                    "Driver": "local",
+                    "Mode": "",
+                    "Options": [
+                         "exec",
+                         "nosuid",
+                         "nodev",
+                         "rbind"
+                    ],
+                    "RW": true,
+                    "Propagation": "rprivate"
+               },
+               {
+                    "Type": "bind",
+                    "Source": "/lib/modules",
+                    "Destination": "/lib/modules",
+                    "Driver": "",
+                    "Mode": "",
+                    "Options": [
+                         "rbind"
+                    ],
+                    "RW": false,
+                    "Propagation": "rprivate"
+               }
+          ],
+          "Dependencies": [],
+          "NetworkSettings": {
+               "EndpointID": "",
+               "Gateway": "",
+               "IPAddress": "",
+               "IPPrefixLen": 0,
+               "IPv6Gateway": "",
+               "GlobalIPv6Address": "",
+               "GlobalIPv6PrefixLen": 0,
+               "MacAddress": "",
+               "Bridge": "",
+               "SandboxID": "",
+               "HairpinMode": false,
+               "LinkLocalIPv6Address": "",
+               "LinkLocalIPv6PrefixLen": 0,
+               "Ports": {
+                    "22/tcp": [
+                         {
+                              "HostIp": "127.0.0.1",
+                              "HostPort": "45601"
+                         }
+                    ],
+                    "2376/tcp": [
+                         {
+                              "HostIp": "127.0.0.1",
+                              "HostPort": "34849"
+                         }
+                    ],
+                    "32443/tcp": [
+                         {
+                              "HostIp": "127.0.0.1",
+                              "HostPort": "38915"
+                         }
+                    ],
+                    "5000/tcp": [
+                         {
+                              "HostIp": "127.0.0.1",
+                              "HostPort": "40225"
+                         }
+                    ],
+                    "8443/tcp": [
+                         {
+                              "HostIp": "127.0.0.1",
+                              "HostPort": "33891"
+                         }
+                    ]
+               },
+               "SandboxKey": "",
+               "Networks": {
+                    "minikube": {
+                         "EndpointID": "",
+                         "Gateway": "",
+                         "IPAddress": "",
+                         "IPPrefixLen": 0,
+                         "IPv6Gateway": "",
+                         "GlobalIPv6Address": "",
+                         "GlobalIPv6PrefixLen": 0,
+                         "MacAddress": "",
+                         "NetworkID": "0d0817342d998dd3a5e5c2e832cc60fbea1b45b9879a7a77487506d9e7e4f945",
+                         "DriverOpts": null,
+                         "IPAMConfig": null,
+                         "Links": null,
+                         "Aliases": [
+                              "47a3d30c6309",
+                              "minikube"
+                         ]
+                    }
+               }
+          },
+          "Namespace": "",
+          "IsInfra": false,
+          "IsService": false,
+          "KubeExitCodePropagation": "invalid",
+          "lockNumber": 1,
+          "Config": {
+               "Hostname": "minikube",
+               "Domainname": "",
+               "User": "",
+               "AttachStdin": false,
+               "AttachStdout": false,
+               "AttachStderr": false,
+               "Tty": true,
+               "OpenStdin": false,
+               "StdinOnce": false,
+               "Env": [
+                    "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                    "container=podman",
+                    "TERM=xterm",
+                    "HOSTNAME=minikube",
+                    "HOME=/root"
+               ],
+               "Cmd": null,
+               "Image": "gcr.io/k8s-minikube/kicbase:v0.0.50",
+               "Volumes": null,
+               "WorkingDir": "/",
+               "Entrypoint": [
+                    "/usr/local/bin/entrypoint",
+                    "/sbin/init"
+               ],
+               "OnBuild": null,
+               "Labels": {
+                    "created_by.minikube.sigs.k8s.io": "true",
+                    "mode.minikube.sigs.k8s.io": "minikube",
+                    "name.minikube.sigs.k8s.io": "minikube",
+                    "role.minikube.sigs.k8s.io": ""
+               },
+               "Annotations": {
+                    "io.container.manager": "libpod",
+                    "io.podman.annotations.privileged": "TRUE",
+                    "io.podman.annotations.seccomp": "unconfined",
+                    "org.opencontainers.image.stopSignal": "37",
+                    "org.systemd.property.KillSignal": "37",
+                    "org.systemd.property.TimeoutStopUSec": "uint64 10000000"
+               },
+               "StopSignal": "SIGRTMIN+3",
+               "HealthcheckOnFailureAction": "none",
+               "HealthLogDestination": "local",
+               "HealthcheckMaxLogCount": 5,
+               "HealthcheckMaxLogSize": 500,
+               "CreateCommand": [
+                    "podman",
+                    "run",
+                    "-d",
+                    "-t",
+                    "--privileged",
+                    "--security-opt",
+                    "seccomp=unconfined",
+                    "--tmpfs",
+                    "/tmp",
+                    "--tmpfs",
+                    "/run",
+                    "-v",
+                    "/lib/modules:/lib/modules:ro",
+                    "--hostname",
+                    "minikube",
+                    "--name",
+                    "minikube",
+                    "--label",
+                    "created_by.minikube.sigs.k8s.io=true",
+                    "--label",
+                    "name.minikube.sigs.k8s.io=minikube",
+                    "--label",
+                    "role.minikube.sigs.k8s.io=",
+                    "--label",
+                    "mode.minikube.sigs.k8s.io=minikube",
+                    "--network",
+                    "minikube",
+                    "--ip",
+                    "192.168.49.2",
+                    "--volume",
+                    "minikube:/var:exec",
+                    "--memory=7800mb",
+                    "-e",
+                    "container=podman",
+                    "--expose",
+                    "8443",
+                    "--publish=127.0.0.1::8443",
+                    "--publish=127.0.0.1::22",
+                    "--publish=127.0.0.1::2376",
+                    "--publish=127.0.0.1::5000",
+                    "--publish=127.0.0.1::32443",
+                    "gcr.io/k8s-minikube/kicbase:v0.0.50"
+               ],
+               "Umask": "0022",
+               "Timeout": 0,
+               "StopTimeout": 10,
+               "Passwd": true,
+               "sdNotifyMode": "container",
+               "ExposedPorts": {
+                    "22/tcp": {},
+                    "2376/tcp": {},
+                    "32443/tcp": {},
+                    "5000/tcp": {},
+                    "8443/tcp": {}
+               }
+          },
+          "HostConfig": {
+               "Binds": [
+                    "minikube:/var:exec,rprivate,nosuid,nodev,rbind",
+                    "/lib/modules:/lib/modules:ro,rprivate,rbind"
+               ],
+               "CgroupManager": "cgroupfs",
+               "CgroupMode": "private",
+               "ContainerIDFile": "",
+               "LogConfig": {
+                    "Type": "k8s-file",
+                    "Config": null,
+                    "Path": "/home/chris/.local/share/containers/storage/overlay-containers/47a3d30c630924a61ab6ec28c0f31d192cfa86d2a4005e47dcaa2bdff832fa95/userdata/ctr.log",
+                    "Tag": "",
+                    "Size": "-1B"
+               },
+               "NetworkMode": "bridge",
+               "PortBindings": {
+                    "22/tcp": [
+                         {
+                              "HostIp": "127.0.0.1",
+                              "HostPort": "45601"
+                         }
+                    ],
+                    "2376/tcp": [
+                         {
+                              "HostIp": "127.0.0.1",
+                              "HostPort": "34849"
+                         }
+                    ],
+                    "32443/tcp": [
+                         {
+                              "HostIp": "127.0.0.1",
+                              "HostPort": "38915"
+                         }
+                    ],
+                    "5000/tcp": [
+                         {
+                              "HostIp": "127.0.0.1",
+                              "HostPort": "40225"
+                         }
+                    ],
+                    "8443/tcp": [
+                         {
+                              "HostIp": "127.0.0.1",
+                              "HostPort": "33891"
+                         }
+                    ]
+               },
+               "RestartPolicy": {
+                    "Name": "no",
+                    "MaximumRetryCount": 0
+               },
+               "AutoRemove": false,
+               "AutoRemoveImage": false,
+               "Annotations": {
+                    "io.container.manager": "libpod",
+                    "io.podman.annotations.privileged": "TRUE",
+                    "io.podman.annotations.seccomp": "unconfined",
+                    "org.opencontainers.image.stopSignal": "37",
+                    "org.systemd.property.KillSignal": "37",
+                    "org.systemd.property.TimeoutStopUSec": "uint64 10000000"
+               },
+               "VolumeDriver": "",
+               "VolumesFrom": null,
+               "CapAdd": [],
+               "CapDrop": [],
+               "Dns": [],
+               "DnsOptions": null,
+               "DnsSearch": null,
+               "ExtraHosts": null,
+               "HostsFile": "",
+               "GroupAdd": null,
+               "IpcMode": "shareable",
+               "Cgroup": "",
+               "Cgroups": "default",
+               "Links": null,
+               "OomScoreAdj": 0,
+               "PidMode": "private",
+               "Privileged": true,
+               "PublishAllPorts": false,
+               "ReadonlyRootfs": false,
+               "SecurityOpt": [
+                    "seccomp=unconfined",
+                    "unmask=all"
+               ],
+               "Tmpfs": {
+                    "/run": "rprivate,nosuid,nodev,tmpcopyup",
+                    "/tmp": "rprivate,nosuid,nodev,tmpcopyup"
+               },
+               "UTSMode": "private",
+               "UsernsMode": "",
+               "ShmSize": 65536000,
+               "Runtime": "oci",
+               "ConsoleSize": [
+                    0,
+                    0
+               ],
+               "Isolation": "",
+               "CpuShares": 0,
+               "Memory": 8178892800,
+               "NanoCpus": 0,
+               "CgroupParent": "",
+               "BlkioWeight": 0,
+               "BlkioWeightDevice": null,
+               "BlkioDeviceReadBps": null,
+               "BlkioDeviceWriteBps": null,
+               "BlkioDeviceReadIOps": null,
+               "BlkioDeviceWriteIOps": null,
+               "CpuPeriod": 0,
+               "CpuQuota": 0,
+               "CpuRealtimePeriod": 0,
+               "CpuRealtimeRuntime": 0,
+               "CpusetCpus": "",
+               "CpusetMems": "",
+               "Devices": [],
+               "DiskQuota": 0,
+               "KernelMemory": 0,
+               "MemoryReservation": 0,
+               "MemorySwap": 16357785600,
+               "MemorySwappiness": null,
+               "OomKillDisable": false,
+               "PidsLimit": 0,
+               "Ulimits": [
+                    {
+                         "Name": "RLIMIT_NOFILE",
+                         "Soft": 4096,
+                         "Hard": 4096
+                    },
+                    {
+                         "Name": "RLIMIT_NPROC",
+                         "Soft": 124914,
+                         "Hard": 124914
+                    }
+               ],
+               "CpuCount": 0,
+               "CpuPercent": 0,
+               "IOMaximumIOps": 0,
+               "IOMaximumBandwidth": 0,
+               "CgroupConf": null
+          },
+          "UseImageHosts": false,
+          "UseImageHostname": false
+     }
+]
+
+-- /stdout --
+I1207 16:43:19.844838  186011 cli_runner.go:164] Run: podman logs --timestamps minikube
+I1207 16:43:19.877543  186011 errors.go:91] Postmortem logs ("podman logs --timestamps minikube"): -- stdout --
+2026-12-07T16:42:55.432651419Z + userns=
+2026-12-07T16:42:55.432669649Z + grep -Eqv '0[[:space:]]+0[[:space:]]+4294967295' /proc/self/uid_map
+2026-12-07T16:42:55.433222758Z + userns=1
+2026-12-07T16:42:55.433228308Z + echo 'INFO: running in a user namespace (experimental)'
+2026-12-07T16:42:55.433228308Z INFO: running in a user namespace (experimental)
+2026-12-07T16:42:55.433795406Z + validate_userns
+2026-12-07T16:42:55.433806806Z + [[ -z 1 ]]
+2026-12-07T16:42:55.433806806Z + local nofile_hard
+2026-12-07T16:42:55.433989536Z ++ ulimit -Hn
+2026-12-07T16:42:55.434093816Z + nofile_hard=4096
+2026-12-07T16:42:55.434102906Z + local nofile_hard_expected=64000
+2026-12-07T16:42:55.434108036Z + [[ 4096 -lt 64000 ]]
+2026-12-07T16:42:55.434121816Z + echo 'WARN: UserNS: expected RLIMIT_NOFILE to be at least 64000, got 4096'
+2026-12-07T16:42:55.434126886Z WARN: UserNS: expected RLIMIT_NOFILE to be at least 64000, got 4096
+2026-12-07T16:42:55.434132056Z + [[ -f /sys/fs/cgroup/cgroup.controllers ]]
+2026-12-07T16:42:55.434137046Z + for f in cpu memory pids
+2026-12-07T16:42:55.434142026Z + grep -qw cpu /sys/fs/cgroup/cgroup.controllers
+2026-12-07T16:42:55.434738554Z + for f in cpu memory pids
+2026-12-07T16:42:55.434749864Z + grep -qw memory /sys/fs/cgroup/cgroup.controllers
+2026-12-07T16:42:55.435271403Z + for f in cpu memory pids
+2026-12-07T16:42:55.435280783Z + grep -qw pids /sys/fs/cgroup/cgroup.controllers
+2026-12-07T16:42:55.435906341Z + configure_containerd
+2026-12-07T16:42:55.435915281Z + local snapshotter=
+2026-12-07T16:42:55.435922201Z + [[ -n 1 ]]
+2026-12-07T16:42:55.435934401Z + sed -i 's/restrict_oom_score_adj = false/restrict_oom_score_adj = true/' /etc/containerd/config.toml
+2026-12-07T16:42:55.436919339Z + [[ -z '' ]]
+2026-12-07T16:42:55.436919339Z + overlayfs_preferrable
+2026-12-07T16:42:55.436949829Z + [[ -z 1 ]]
+2026-12-07T16:42:55.436949829Z + [[ -e /sys/module/overlay/parameters/permit_mounts_in_userns ]]
+2026-12-07T16:42:55.437137808Z ++ mktemp -d
+2026-12-07T16:42:55.437473318Z + tmp=/tmp/tmp.Z2foeKIS3J
+2026-12-07T16:42:55.437496768Z + mkdir -p /tmp/tmp.Z2foeKIS3J/l /tmp/tmp.Z2foeKIS3J/u /tmp/tmp.Z2foeKIS3J/w /tmp/tmp.Z2foeKIS3J/m
+2026-12-07T16:42:55.438026466Z + mount -t overlay -o lowerdir=/tmp/tmp.Z2foeKIS3J/l,upperdir=/tmp/tmp.Z2foeKIS3J/u,workdir=/tmp/tmp.Z2foeKIS3J/w overlay /tmp/tmp.Z2foeKIS3J/m
+2026-12-07T16:42:55.438954884Z + umount /tmp/tmp.Z2foeKIS3J/m
+2026-12-07T16:42:55.440154711Z + rm -rf /tmp/tmp.Z2foeKIS3J
+2026-12-07T16:42:55.440703650Z + grep -q _t: /proc/self/attr/current
+2026-12-07T16:42:55.441117949Z grep: /proc/self/attr/current: Invalid argument
+2026-12-07T16:42:55.441188779Z + return 0
+2026-12-07T16:42:55.441204579Z + [[ -z '' ]]
+2026-12-07T16:42:55.441368908Z ++ stat -f -c %T /kind
+2026-12-07T16:42:55.441796997Z + container_filesystem=overlayfs
+2026-12-07T16:42:55.441805667Z + [[ overlayfs == \z\f\s ]]
+2026-12-07T16:42:55.441811897Z + [[ -n '' ]]
+2026-12-07T16:42:55.441831557Z + configure_proxy
+2026-12-07T16:42:55.441837917Z + mkdir -p /etc/systemd/system.conf.d/
+2026-12-07T16:42:55.442373936Z + [[ ! -z '' ]]
+2026-12-07T16:42:55.442373936Z + cat
+2026-12-07T16:42:55.442930475Z + fix_mount
+2026-12-07T16:42:55.442943785Z + echo 'INFO: ensuring we can execute mount/umount even with userns-remap'
+2026-12-07T16:42:55.442943785Z INFO: ensuring we can execute mount/umount even with userns-remap
+2026-12-07T16:42:55.443088064Z ++ which mount
+2026-12-07T16:42:55.443681273Z ++ which umount
+2026-12-07T16:42:55.444171162Z + chown root:root /usr/bin/mount /usr/bin/umount
+2026-12-07T16:42:55.445382919Z ++ which mount
+2026-12-07T16:42:55.445947318Z ++ which umount
+2026-12-07T16:42:55.446422657Z + chmod -s /usr/bin/mount /usr/bin/umount
+2026-12-07T16:42:55.447194575Z +++ which mount
+2026-12-07T16:42:55.447652154Z ++ stat -f -c %T /usr/bin/mount
+2026-12-07T16:42:55.448121403Z + [[ overlayfs == \a\u\f\s ]]
+2026-12-07T16:42:55.448136493Z + echo 'INFO: remounting /sys read-only'
+2026-12-07T16:42:55.448136493Z INFO: remounting /sys read-only
+2026-12-07T16:42:55.448147962Z + mount -o remount,ro /sys
+2026-12-07T16:42:55.449484769Z mount: /sys: permission denied.
+2026-12-07T16:42:55.449484769Z        dmesg(1) may have more information after failed mount system call.
+2026-12-07T16:42:55.449587889Z + [[ -n 1 ]]
+2026-12-07T16:42:55.449587889Z + echo 'INFO: UserNS: ignoring mount fail'
+2026-12-07T16:42:55.449598179Z INFO: UserNS: ignoring mount fail
+2026-12-07T16:42:55.449604739Z + echo 'INFO: making mounts shared'
+2026-12-07T16:42:55.449604739Z INFO: making mounts shared
+2026-12-07T16:42:55.449610939Z + mount --make-rshared /
+2026-12-07T16:42:55.450407317Z + retryable_fix_cgroup
+2026-12-07T16:42:55.450563777Z ++ seq 0 10
+2026-12-07T16:42:55.450893936Z + for i in $(seq 0 10)
+2026-12-07T16:42:55.450899996Z + fix_cgroup
+2026-12-07T16:42:55.450935106Z + [[ -f /sys/fs/cgroup/cgroup.controllers ]]
+2026-12-07T16:42:55.450945716Z + echo 'INFO: detected cgroup v2'
+2026-12-07T16:42:55.450945716Z INFO: detected cgroup v2
+2026-12-07T16:42:55.450951596Z + return
+2026-12-07T16:42:55.450960516Z + return
+2026-12-07T16:42:55.450971436Z + fix_machine_id
+2026-12-07T16:42:55.450977546Z + echo 'INFO: clearing and regenerating /etc/machine-id'
+2026-12-07T16:42:55.450983146Z INFO: clearing and regenerating /etc/machine-id
+2026-12-07T16:42:55.450988876Z + rm -f /etc/machine-id
+2026-12-07T16:42:55.451412735Z + systemd-machine-id-setup
+2026-12-07T16:42:55.453798799Z Initializing machine ID from D-Bus machine ID.
+2026-12-07T16:42:55.456187144Z + fix_product_name
+2026-12-07T16:42:55.456199163Z + [[ -f /sys/class/dmi/id/product_name ]]
+2026-12-07T16:42:55.456238573Z + echo 'INFO: faking /sys/class/dmi/id/product_name to be "kind"'
+2026-12-07T16:42:55.456238573Z INFO: faking /sys/class/dmi/id/product_name to be "kind"
+2026-12-07T16:42:55.456252863Z + echo kind
+2026-12-07T16:42:55.456377503Z + mount -o ro,bind /kind/product_name /sys/class/dmi/id/product_name
+2026-12-07T16:42:55.457301071Z + fix_product_uuid
+2026-12-07T16:42:55.457308751Z + [[ ! -f /kind/product_uuid ]]
+2026-12-07T16:42:55.457318861Z + cat /proc/sys/kernel/random/uuid
+2026-12-07T16:42:55.457796630Z + [[ -f /sys/class/dmi/id/product_uuid ]]
+2026-12-07T16:42:55.457812290Z + echo 'INFO: faking /sys/class/dmi/id/product_uuid to be random'
+2026-12-07T16:42:55.457818300Z INFO: faking /sys/class/dmi/id/product_uuid to be random
+2026-12-07T16:42:55.457827300Z + mount -o ro,bind /kind/product_uuid /sys/class/dmi/id/product_uuid
+2026-12-07T16:42:55.458659458Z + [[ -f /sys/devices/virtual/dmi/id/product_uuid ]]
+2026-12-07T16:42:55.458666838Z + echo 'INFO: faking /sys/devices/virtual/dmi/id/product_uuid as well'
+2026-12-07T16:42:55.458672868Z INFO: faking /sys/devices/virtual/dmi/id/product_uuid as well
+2026-12-07T16:42:55.458682278Z + mount -o ro,bind /kind/product_uuid /sys/devices/virtual/dmi/id/product_uuid
+2026-12-07T16:42:55.459464386Z + select_iptables
+2026-12-07T16:42:55.459580005Z + local mode num_legacy_lines num_nft_lines
+2026-12-07T16:42:55.459947345Z ++ grep -c '^-'
+2026-12-07T16:42:55.461063792Z ++ true
+2026-12-07T16:42:55.461166882Z + num_legacy_lines=0
+2026-12-07T16:42:55.461540461Z ++ grep -c '^-'
+2026-12-07T16:42:55.463439366Z ++ true
+2026-12-07T16:42:55.463530876Z + num_nft_lines=0
+2026-12-07T16:42:55.463551906Z + '[' 0 -ge 0 ']'
+2026-12-07T16:42:55.463556456Z + mode=legacy
+2026-12-07T16:42:55.463560626Z + echo 'INFO: setting iptables to detected mode: legacy'
+2026-12-07T16:42:55.463564796Z INFO: setting iptables to detected mode: legacy
+2026-12-07T16:42:55.463573006Z + update-alternatives --set iptables /usr/sbin/iptables-legacy
+2026-12-07T16:42:55.463592546Z + echo 'retryable update-alternatives: --set iptables /usr/sbin/iptables-legacy'
+2026-12-07T16:42:55.463596856Z + local 'args=--set iptables /usr/sbin/iptables-legacy'
+2026-12-07T16:42:55.463780466Z ++ seq 0 15
+2026-12-07T16:42:55.464181525Z + for i in $(seq 0 15)
+2026-12-07T16:42:55.464192225Z + /usr/bin/update-alternatives --set iptables /usr/sbin/iptables-legacy
+2026-12-07T16:42:55.466216750Z + return
+2026-12-07T16:42:55.466243120Z + update-alternatives --set ip6tables /usr/sbin/ip6tables-legacy
+2026-12-07T16:42:55.466259060Z + echo 'retryable update-alternatives: --set ip6tables /usr/sbin/ip6tables-legacy'
+2026-12-07T16:42:55.466265060Z + local 'args=--set ip6tables /usr/sbin/ip6tables-legacy'
+2026-12-07T16:42:55.466432229Z ++ seq 0 15
+2026-12-07T16:42:55.466767789Z + for i in $(seq 0 15)
+2026-12-07T16:42:55.466782138Z + /usr/bin/update-alternatives --set ip6tables /usr/sbin/ip6tables-legacy
+2026-12-07T16:42:55.468845564Z + return
+2026-12-07T16:42:55.468892814Z + enable_network_magic
+2026-12-07T16:42:55.469163163Z + local docker_embedded_dns_ip=127.0.0.11
+2026-12-07T16:42:55.469163163Z + local docker_host_ip
+2026-12-07T16:42:55.469505482Z ++ cut '-d ' -f1
+2026-12-07T16:42:55.469517512Z ++ head -n1 /dev/fd/63
+2026-12-07T16:42:55.469554642Z +++ timeout 5 getent ahostsv4 host.docker.internal
+2026-12-07T16:42:55.470831569Z + docker_host_ip=169.254.1.2
+2026-12-07T16:42:55.470839389Z + [[ -z 169.254.1.2 ]]
+2026-12-07T16:42:55.470843999Z + [[ 169.254.1.2 =~ ^127\.[0-9]+\.[0-9]+\.[0-9]+$ ]]
+2026-12-07T16:42:55.470995339Z + iptables-save
+2026-12-07T16:42:55.471168438Z + iptables-restore
+2026-12-07T16:42:55.472156136Z + sed -e 's/-d 127.0.0.11/-d 169.254.1.2/g' -e 's/-A OUTPUT \(.*\) -j DOCKER_OUTPUT/\0\n-A PREROUTING \1 -j DOCKER_OUTPUT/' -e 's/--to-source :53/--to-source 169.254.1.2:53/g' -e 's/p -j DNAT --to-destination 127.0.0.11/p --dport 53 -j DNAT --to-destination 127.0.0.11/g'
+2026-12-07T16:42:55.472737784Z + cp /etc/resolv.conf /etc/resolv.conf.original
+2026-12-07T16:42:55.473562252Z ++ sed -e s/127.0.0.11/169.254.1.2/g /etc/resolv.conf.original
+2026-12-07T16:42:55.474055181Z + replaced='search dns.podman internal
+2026-12-07T16:42:55.474055181Z nameserver 192.168.49.1'
+2026-12-07T16:42:55.474063401Z + [[ '' == '' ]]
+2026-12-07T16:42:55.474063401Z + echo 'search dns.podman internal
+2026-12-07T16:42:55.474063401Z nameserver 192.168.49.1'
+2026-12-07T16:42:55.474108551Z + files_to_update=('/etc/kubernetes/manifests/etcd.yaml' '/etc/kubernetes/manifests/kube-apiserver.yaml' '/etc/kubernetes/manifests/kube-controller-manager.yaml' '/etc/kubernetes/manifests/kube-scheduler.yaml' '/etc/kubernetes/controller-manager.conf' '/etc/kubernetes/scheduler.conf' '/kind/kubeadm.conf' '/var/lib/kubelet/kubeadm-flags.env')
+2026-12-07T16:42:55.474115801Z + local files_to_update
+2026-12-07T16:42:55.474123051Z + local should_fix_certificate=false
+2026-12-07T16:42:55.474579240Z ++ cut '-d ' -f1
+2026-12-07T16:42:55.474698360Z ++ head -n1 /dev/fd/63
+2026-12-07T16:42:55.474860479Z ++++ hostname
+2026-12-07T16:42:55.475200709Z +++ timeout 5 getent ahostsv4 minikube
+2026-12-07T16:42:55.476283746Z + curr_ipv4=192.168.49.2
+2026-12-07T16:42:55.476293416Z + echo 'INFO: Detected IPv4 address: 192.168.49.2'
+2026-12-07T16:42:55.476293416Z INFO: Detected IPv4 address: 192.168.49.2
+2026-12-07T16:42:55.476306936Z + '[' -f /kind/old-ipv4 ']'
+2026-12-07T16:42:55.476323446Z + [[ -n 192.168.49.2 ]]
+2026-12-07T16:42:55.476327806Z + echo -n 192.168.49.2
+2026-12-07T16:42:55.476838045Z ++ cut '-d ' -f1
+2026-12-07T16:42:55.476875965Z ++ head -n1 /dev/fd/63
+2026-12-07T16:42:55.477066704Z ++++ hostname
+2026-12-07T16:42:55.477387233Z +++ timeout 5 getent ahostsv6 minikube
+2026-12-07T16:42:55.478397371Z + curr_ipv6=::ffff:192.168.49.2
+2026-12-07T16:42:55.478407781Z + echo 'INFO: Detected IPv6 address: ::ffff:192.168.49.2'
+2026-12-07T16:42:55.478412831Z INFO: Detected IPv6 address: ::ffff:192.168.49.2
+2026-12-07T16:42:55.478420681Z + '[' -f /kind/old-ipv6 ']'
+2026-12-07T16:42:55.478433001Z + [[ -n ::ffff:192.168.49.2 ]]
+2026-12-07T16:42:55.478433001Z + echo -n ::ffff:192.168.49.2
+2026-12-07T16:42:55.478484911Z + false
+2026-12-07T16:42:55.478676730Z ++ uname -a
+2026-12-07T16:42:55.479007990Z + echo 'entrypoint completed: Linux minikube 6.18.65-gentoo-dist #1 SMP PREEMPT_DYNAMIC Mon Nov 30 12:28:20 -00 2026 x86_64 GNU/Linux'
+2026-12-07T16:42:55.479007990Z entrypoint completed: Linux minikube 6.18.65-gentoo-dist #1 SMP PREEMPT_DYNAMIC Mon Nov 30 12:28:20 -00 2026 x86_64 GNU/Linux
+2026-12-07T16:42:55.479040090Z + exec /sbin/init
+2026-12-07T16:42:55.484072658Z systemd 252.39-1~deb12u1 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -BPF_FRAMEWORK -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+2026-12-07T16:42:55.484072658Z Detected virtualization podman.
+2026-12-07T16:42:55.484072658Z Detected architecture x86-64.
+2026-12-07T16:42:55.484072658Z 
+2026-12-07T16:42:55.484072658Z Welcome to [1mDebian GNU/Linux 12 (bookworm)[0m!
+2026-12-07T16:42:55.484072658Z 
+2026-12-07T16:42:55.484072658Z [0;1;31mFailed to create /init.scope control group: Permission denied[0m
+2026-12-07T16:42:55.484072658Z [0;1;31mFailed to allocate manager object: Permission denied[0m
+2026-12-07T16:42:55.484072658Z [[0;1;31m!!!!!![0m] Failed to allocate manager object.
+2026-12-07T16:42:55.484072658Z [0;1;31mExiting PID 1...[0m
+
+-- /stdout --
+I1207 16:43:19.877580  186011 cli_runner.go:164] Run: podman system info --format json
+I1207 16:43:20.022435  186011 info.go:288] podman info: {Host:{BuildahVersion:1.45.2 CgroupVersion:v2 Conmon:{Package:app-containers/conmon-2.2.1 Path:/usr/libexec/podman/conmon Version:conmon version 2.2.1, commit: } Distribution:{Distribution:'gentoo' Version:'2.18'} MemFree:19976552448 MemTotal:32774782976 OCIRuntime:{Name:crun Package:app-containers/crun-1.29.1-r1 Path:/usr/bin/crun Version:crun version 1.29.1
+commit: f0d911de5587342cfeb16473bf32ecdfeaf25957
+rundir: /run/user/1000/crun
+spec: 1.0.0
++SELINUX +APPARMOR +CAP +SECCOMP +EBPF +JSON_C} SwapFree:8589930496 SwapTotal:8589930496 Arch:amd64 Cpus:12 Eventlogger:file Hostname:theseus Kernel:6.18.65-gentoo-dist Os:linux Security:{Rootless:true} Uptime:9h 11m 38.00s (Approximately 0.38 days)} Registries:{Search:[ghcr.io docker.io]} Store:{ConfigFile: ContainerStore:{Number:1} GraphDriverName:overlay GraphOptions:{} GraphRoot:/home/chris/.local/share/containers/storage GraphStatus:{BackingFilesystem:xfs NativeOverlayDiff:true SupportsDType:true UsingMetacopy:false} ImageStore:{Number:2} RunRoot:/run/user/1000/containers VolumePath:/home/chris/.local/share/containers/storage/volumes}}
+I1207 16:43:20.022459  186011 errors.go:106] postmortem podman info: {Host:{BuildahVersion:1.45.2 CgroupVersion:v2 Conmon:{Package:app-containers/conmon-2.2.1 Path:/usr/libexec/podman/conmon Version:conmon version 2.2.1, commit: } Distribution:{Distribution:'gentoo' Version:'2.18'} MemFree:19976552448 MemTotal:32774782976 OCIRuntime:{Name:crun Package:app-containers/crun-1.29.1-r1 Path:/usr/bin/crun Version:crun version 1.29.1
+commit: f0d911de5587342cfeb16473bf32ecdfeaf25957
+rundir: /run/user/1000/crun
+spec: 1.0.0
++SELINUX +APPARMOR +CAP +SECCOMP +EBPF +JSON_C} SwapFree:8589930496 SwapTotal:8589930496 Arch:amd64 Cpus:12 Eventlogger:file Hostname:theseus Kernel:6.18.65-gentoo-dist Os:linux Security:{Rootless:true} Uptime:9h 11m 38.00s (Approximately 0.38 days)} Registries:{Search:[ghcr.io docker.io]} Store:{ConfigFile: ContainerStore:{Number:1} GraphDriverName:overlay GraphOptions:{} GraphRoot:/home/chris/.local/share/containers/storage GraphStatus:{BackingFilesystem:xfs NativeOverlayDiff:true SupportsDType:true UsingMetacopy:false} ImageStore:{Number:2} RunRoot:/run/user/1000/containers VolumePath:/home/chris/.local/share/containers/storage/volumes}}
+I1207 16:43:20.022491  186011 network_create.go:285] running [podman network inspect minikube] to gather additional debugging logs...
+I1207 16:43:20.022500  186011 cli_runner.go:164] Run: podman network inspect minikube
+I1207 16:43:20.055101  186011 network_create.go:290] output of [podman network inspect minikube]: -- stdout --
+[
+     {
+          "name": "minikube",
+          "id": "0d0817342d998dd3a5e5c2e832cc60fbea1b45b9879a7a77487506d9e7e4f945",
+          "driver": "bridge",
+          "network_interface": "podman1",
+          "created": "2026-12-07T16:42:54.053032876Z",
+          "subnets": [
+               {
+                    "subnet": "192.168.49.0/24",
+                    "gateway": "192.168.49.1"
+               }
+          ],
+          "ipv6_enabled": false,
+          "internal": false,
+          "dns_enabled": true,
+          "labels": {
+               "created_by.minikube.sigs.k8s.io": "true",
+               "name.minikube.sigs.k8s.io": "minikube"
+          },
+          "ipam_options": {
+               "driver": "host-local"
+          },
+          "containers": {}
+     }
+]
+
+-- /stdout --
+I1207 16:43:20.055147  186011 cli_runner.go:164] Run: podman system info --format json
+I1207 16:43:20.205261  186011 info.go:288] podman info: {Host:{BuildahVersion:1.45.2 CgroupVersion:v2 Conmon:{Package:app-containers/conmon-2.2.1 Path:/usr/libexec/podman/conmon Version:conmon version 2.2.1, commit: } Distribution:{Distribution:'gentoo' Version:'2.18'} MemFree:19981733888 MemTotal:32774782976 OCIRuntime:{Name:crun Package:app-containers/crun-1.29.1-r1 Path:/usr/bin/crun Version:crun version 1.29.1
+commit: f0d911de5587342cfeb16473bf32ecdfeaf25957
+rundir: /run/user/1000/crun
+spec: 1.0.0
++SELINUX +APPARMOR +CAP +SECCOMP +EBPF +JSON_C} SwapFree:8589930496 SwapTotal:8589930496 Arch:amd64 Cpus:12 Eventlogger:file Hostname:theseus Kernel:6.18.65-gentoo-dist Os:linux Security:{Rootless:true} Uptime:9h 11m 38.00s (Approximately 0.38 days)} Registries:{Search:[ghcr.io docker.io]} Store:{ConfigFile: ContainerStore:{Number:1} GraphDriverName:overlay GraphOptions:{} GraphRoot:/home/chris/.local/share/containers/storage GraphStatus:{BackingFilesystem:xfs NativeOverlayDiff:true SupportsDType:true UsingMetacopy:false} ImageStore:{Number:2} RunRoot:/run/user/1000/containers VolumePath:/home/chris/.local/share/containers/storage/volumes}}
+I1207 16:43:20.205289  186011 client.go:176] duration metric: took 26.336212298s to LocalClient.Create
+I1207 16:43:22.206168  186011 ssh_runner.go:194] Run: sh -c "df -h /var | awk 'NR==2{print $5}'"
+I1207 16:43:22.206192  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:22.236703  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I1207 16:43:22.271193  186011 sshutil.go:53] new ssh client: &{IP:127.0.0.1 Port:45601 SSHKeyPath:/home/chris/.minikube/machines/minikube/id_rsa Username:docker}
+I1207 16:43:22.271235  186011 retry.go:85] will retry after 300ms: new client: new client: Error creating new native config from ssh using: docker, &{[] [/home/chris/.minikube/machines/minikube/id_rsa]}: open /home/chris/.minikube/machines/minikube/id_rsa: no such file or directory
+I1207 16:43:22.605871  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:22.635869  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I1207 16:43:22.669565  186011 sshutil.go:53] new ssh client: &{IP:127.0.0.1 Port:45601 SSHKeyPath:/home/chris/.minikube/machines/minikube/id_rsa Username:docker}
+I1207 16:43:23.067643  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:23.097960  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I1207 16:43:23.132399  186011 sshutil.go:53] new ssh client: &{IP:127.0.0.1 Port:45601 SSHKeyPath:/home/chris/.minikube/machines/minikube/id_rsa Username:docker}
+I1207 16:43:23.968722  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:23.998759  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I1207 16:43:24.032732  186011 sshutil.go:53] new ssh client: &{IP:127.0.0.1 Port:45601 SSHKeyPath:/home/chris/.minikube/machines/minikube/id_rsa Username:docker}
+W1207 16:43:24.032779  186011 start.go:267] error running df -h /var: NewSession: new client: new client: Error creating new native config from ssh using: docker, &{[] [/home/chris/.minikube/machines/minikube/id_rsa]}: open /home/chris/.minikube/machines/minikube/id_rsa: no such file or directory
+W1207 16:43:24.032792  186011 start.go:234] error getting percentage of /var that is free: NewSession: new client: new client: Error creating new native config from ssh using: docker, &{[] [/home/chris/.minikube/machines/minikube/id_rsa]}: open /home/chris/.minikube/machines/minikube/id_rsa: no such file or directory
+I1207 16:43:24.032827  186011 ssh_runner.go:194] Run: sh -c "df -BG /var | awk 'NR==2{print $4}'"
+I1207 16:43:24.032858  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:24.064036  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I1207 16:43:24.097561  186011 sshutil.go:53] new ssh client: &{IP:127.0.0.1 Port:45601 SSHKeyPath:/home/chris/.minikube/machines/minikube/id_rsa Username:docker}
+I1207 16:43:24.250124  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:24.280638  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I1207 16:43:24.314741  186011 sshutil.go:53] new ssh client: &{IP:127.0.0.1 Port:45601 SSHKeyPath:/home/chris/.minikube/machines/minikube/id_rsa Username:docker}
+I1207 16:43:24.859141  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:24.889321  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I1207 16:43:24.925464  186011 sshutil.go:53] new ssh client: &{IP:127.0.0.1 Port:45601 SSHKeyPath:/home/chris/.minikube/machines/minikube/id_rsa Username:docker}
+I1207 16:43:25.722698  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:25.753237  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+I1207 16:43:25.787753  186011 sshutil.go:53] new ssh client: &{IP:127.0.0.1 Port:45601 SSHKeyPath:/home/chris/.minikube/machines/minikube/id_rsa Username:docker}
+W1207 16:43:25.787785  186011 start.go:282] error running df -BG /var: NewSession: new client: new client: Error creating new native config from ssh using: docker, &{[] [/home/chris/.minikube/machines/minikube/id_rsa]}: open /home/chris/.minikube/machines/minikube/id_rsa: no such file or directory
+W1207 16:43:25.787789  186011 start.go:239] error getting GiB of /var that is available: NewSession: new client: new client: Error creating new native config from ssh using: docker, &{[] [/home/chris/.minikube/machines/minikube/id_rsa]}: open /home/chris/.minikube/machines/minikube/id_rsa: no such file or directory
+I1207 16:43:25.787799  186011 start.go:127] duration metric: took 31.920047489s to createHost
+I1207 16:43:25.787803  186011 start.go:82] releasing machines lock for "minikube", held for 31.920082779s
+W1207 16:43:25.787812  186011 start.go:726] error starting host: creating host: create: creating: create kic node: container name "minikube": log: 2026-12-07T16:42:55.484072658Z [0;1;31mFailed to create /init.scope control group: Permission denied[0m
+2026-12-07T16:42:55.484072658Z [0;1;31mFailed to allocate manager object: Permission denied[0m
+2026-12-07T16:42:55.484072658Z [[0;1;31m!!!!!![0m] Failed to allocate manager object.
+2026-12-07T16:42:55.484072658Z [0;1;31mExiting PID 1...[0m: container exited unexpectedly
+I1207 16:43:25.787991  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Status}}
+I1207 16:43:25.822596  186011 stop.go:39] StopHost: minikube
+W1207 16:43:25.822708  186011 register.go:133] "Stopping" was not found within the registered steps for "Initial Minikube Setup": [Initial Minikube Setup Selecting Driver Downloading Artifacts Starting Node Updating Driver Pulling Base Image Running on Localhost Local OS Release Creating Container Creating VM Running Remotely Preparing Kubernetes Generating certificates Booting control plane Configuring RBAC rules Configuring CNI Configuring Localhost Environment Verifying Kubernetes Enabling Addons Done]
+I1207 16:43:25.825010  186011 out.go:179] ✋  Stopping node "minikube"  ...
+I1207 16:43:25.826233  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Status}}
+I1207 16:43:25.861258  186011 stop.go:87] host is in state Stopped
+I1207 16:43:25.861288  186011 main.go:144] libmachine: Stopping "minikube"...
+I1207 16:43:25.861329  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Status}}
+I1207 16:43:25.897454  186011 stop.go:66] stop err: Machine "minikube" is already stopped.
+I1207 16:43:25.897466  186011 stop.go:69] host is already stopped
+W1207 16:43:26.897595  186011 register.go:133] "Stopping" was not found within the registered steps for "Initial Minikube Setup": [Initial Minikube Setup Selecting Driver Downloading Artifacts Starting Node Updating Driver Pulling Base Image Running on Localhost Local OS Release Creating Container Creating VM Running Remotely Preparing Kubernetes Generating certificates Booting control plane Configuring RBAC rules Configuring CNI Configuring Localhost Environment Verifying Kubernetes Enabling Addons Done]
+I1207 16:43:26.898981  186011 out.go:179] 🔥  Deleting "minikube" in podman ...
+I1207 16:43:26.900660  186011 cli_runner.go:164] Run: podman container inspect -f {{.Id}} minikube
+I1207 16:43:26.936484  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Status}}
+I1207 16:43:26.970656  186011 cli_runner.go:164] Run: podman exec --privileged -t minikube /bin/bash -c "sudo init 0"
+W1207 16:43:27.003048  186011 cli_runner.go:211] podman exec --privileged -t minikube /bin/bash -c "sudo init 0" returned with exit code 255
+I1207 16:43:27.003062  186011 oci.go:658] error shutdown minikube: podman exec --privileged -t minikube /bin/bash -c "sudo init 0": exit status 255
+stdout:
+
+stderr:
+Error: can only create exec sessions on running containers: container state improper
+I1207 16:43:28.003163  186011 cli_runner.go:164] Run: podman container inspect minikube --format={{.State.Status}}
+I1207 16:43:28.037931  186011 oci.go:666] container minikube status is Stopped
+I1207 16:43:28.037942  186011 oci.go:678] Successfully shutdown container minikube
+I1207 16:43:28.037977  186011 cli_runner.go:164] Run: podman rm -f -v minikube
+I1207 16:43:28.085087  186011 cli_runner.go:164] Run: podman container inspect -f {{.Id}} minikube
+W1207 16:43:28.117445  186011 cli_runner.go:211] podman container inspect -f {{.Id}} minikube returned with exit code 125
+I1207 16:43:28.117475  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:28.146046  186011 cli_runner.go:164] Run: podman network inspect minikube --format "{{range .}}{{if eq .Driver "bridge"}}{{(index .Subnets 0).Subnet}},{{(index .Subnets 0).Gateway}}{{end}}{{end}}"
+I1207 16:43:28.177634  186011 cli_runner.go:164] Run: podman network rm minikube
+W1207 16:43:28.210056  186011 out.go:285] 🤦  StartHost failed, but will try again: creating host: create: creating: create kic node: container name "minikube": log: 2026-12-07T16:42:55.484072658Z [0;1;31mFailed to create /init.scope control group: Permission denied[0m
+2026-12-07T16:42:55.484072658Z [0;1;31mFailed to allocate manager object: Permission denied[0m
+2026-12-07T16:42:55.484072658Z [[0;1;31m!!!!!![0m] Failed to allocate manager object.
+2026-12-07T16:42:55.484072658Z [0;1;31mExiting PID 1...[0m: container exited unexpectedly
+I1207 16:43:28.210070  186011 start.go:742] Will try again in 5 seconds ...
+I1207 16:43:33.214176  186011 start.go:359] acquireMachinesLock for minikube: {Name:mkb3d1d1e6c6d69230ffb485ab31510596c80edc Timeout:10m0s Delay:500ms}
+I1207 16:43:33.214221  186011 start.go:363] duration metric: took 32.909µs to acquireMachinesLock for "minikube"
+I1207 16:43:33.214249  186011 start.go:92] Provisioning new machine with config: &{Name:minikube KeepContext:false EmbedCerts:false MinikubeISO: KicBaseImage:gcr.io/k8s-minikube/kicbase:v0.0.50@sha256:eb4fec00e8ad70adf8e6436f195cc429825ffb85f95afcdb5d8d9deb576f3e93 Memory:7800 CPUs:2 DiskSize:20000 Driver:podman HyperkitVpnKitSock: HyperkitVSockPorts:[] DockerEnv:[] ContainerVolumeMounts:[] InsecureRegistry:[] RegistryMirror:[] HostOnlyCIDR:192.168.59.1/24 HypervVirtualSwitch: HypervUseExternalSwitch:false HypervExternalAdapter: KVMNetwork:default KVMQemuURI:qemu:///system KVMGPU:false KVMHidden:false KVMNUMACount:1 APIServerPort:8443 DockerOpt:[] DisableDriverMounts:false NFSShare:[] NFSSharesRoot:/nfsshares UUID: NoVTXCheck:false DNSProxy:false HostDNSResolver:true HostOnlyNicType:virtio NatNicType:virtio SSHIPAddress: SSHUser:root SSHKey: SSHPort:22 KubernetesConfig:{KubernetesVersion:v1.35.1 ClusterName:minikube Namespace:default APIServerHAVIP: APIServerName:minikubeCA APIServerNames:[] APIServerIPs:[] DNSDomain:cluster.local ContainerRuntime:docker CRISocket: NetworkPlugin:cni FeatureGates:KubeletInUserNamespace=true ServiceCIDR:10.96.0.0/12 ImageRepository: LoadBalancerStartIP: LoadBalancerEndIP: CustomIngressCert: RegistryAliases: ExtraOptions:[] ShouldLoadCachedImages:true EnableDefaultCNI:false CNI:} Nodes:[{Name: IP: Port:8443 KubernetesVersion:v1.35.1 ContainerRuntime:docker ControlPlane:true Worker:true}] Addons:map[] CustomAddonImages:map[] CustomAddonRegistries:map[] VerifyComponents:map[apiserver:true system_pods:true] StartHostTimeout:6m0s ScheduledStop:<nil> ExposedPorts:[] ListenAddress: Network: Subnet: MultiNodeRequested:false ExtraDisks:0 CertExpiration:26280h0m0s MountString: Mount9PVersion:9p2000.L MountGID:docker MountIP: MountMSize:262144 MountOptions:[] MountPort:0 MountType:9p MountUID:docker BinaryMirror: DisableOptimizations:false DisableMetrics:false DisableCoreDNSLog:false CustomQemuFirmwarePath: SocketVMnetClientPath: SocketVMnetPath: StaticIP: SSHAuthSock: SSHAgentPID:0 GPUs: AutoPauseInterval:1m0s Rosetta:false} &{Name: IP: Port:8443 KubernetesVersion:v1.35.1 ContainerRuntime:docker ControlPlane:true Worker:true}
+I1207 16:43:33.214279  186011 start.go:124] createHost starting for "" (driver="podman")
+I1207 16:43:33.216034  186011 out.go:252] 🔥  Creating podman container (CPUs=2, Memory=7800MB) ...
+I1207 16:43:33.216079  186011 start.go:158] libmachine.API.Create for "minikube" (driver="podman")
+I1207 16:43:33.216089  186011 client.go:173] LocalClient.Create starting
+I1207 16:43:33.216123  186011 main.go:144] libmachine: Reading certificate data from /home/chris/.minikube/certs/ca.pem
+I1207 16:43:33.216139  186011 main.go:144] libmachine: Decoding PEM data...
+I1207 16:43:33.216146  186011 main.go:144] libmachine: Parsing certificate...
+I1207 16:43:33.216175  186011 main.go:144] libmachine: Reading certificate data from /home/chris/.minikube/certs/cert.pem
+I1207 16:43:33.216185  186011 main.go:144] libmachine: Decoding PEM data...
+I1207 16:43:33.216192  186011 main.go:144] libmachine: Parsing certificate...
+I1207 16:43:33.216331  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:33.246544  186011 cli_runner.go:164] Run: podman network inspect minikube --format "{{range .}}{{if eq .Driver "bridge"}}{{(index .Subnets 0).Subnet}},{{(index .Subnets 0).Gateway}}{{end}}{{end}}"
+W1207 16:43:33.278242  186011 cli_runner.go:211] podman network inspect minikube --format "{{range .}}{{if eq .Driver "bridge"}}{{(index .Subnets 0).Subnet}},{{(index .Subnets 0).Gateway}}{{end}}{{end}}" returned with exit code 125
+I1207 16:43:33.278267  186011 network_create.go:285] running [podman network inspect minikube] to gather additional debugging logs...
+I1207 16:43:33.278272  186011 cli_runner.go:164] Run: podman network inspect minikube
+W1207 16:43:33.309204  186011 cli_runner.go:211] podman network inspect minikube returned with exit code 125
+I1207 16:43:33.309215  186011 network_create.go:288] error running [podman network inspect minikube]: podman network inspect minikube: exit status 125
+stdout:
+[]
+
+stderr:
+Error: network minikube: unable to find network with name or ID minikube: network not found
+I1207 16:43:33.309225  186011 network_create.go:290] output of [podman network inspect minikube]: -- stdout --
+[]
+
+-- /stdout --
+** stderr ** 
+Error: network minikube: unable to find network with name or ID minikube: network not found
+
+** /stderr **
+I1207 16:43:33.309249  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:33.338193  186011 cli_runner.go:164] Run: podman network inspect podman --format "{{range .}}{{if eq .Driver "bridge"}}{{(index .Subnets 0).Subnet}},{{(index .Subnets 0).Gateway}}{{end}}{{end}}"
+I1207 16:43:33.370788  186011 network.go:208] skipping subnet 192.168.49.0/24 that is reserved: &{IP:192.168.49.0 Netmask:255.255.255.0 Prefix:24 CIDR:192.168.49.0/24 Gateway:192.168.49.1 ClientMin:192.168.49.2 ClientMax:192.168.49.254 Broadcast:192.168.49.255 IsPrivate:true Interface:{IfaceName: IfaceIPv4: IfaceMTU:0 IfaceMAC:} reservation:<nil>}
+I1207 16:43:33.371022  186011 network.go:205] using free private subnet 192.168.58.0/24: &{IP:192.168.58.0 Netmask:255.255.255.0 Prefix:24 CIDR:192.168.58.0/24 Gateway:192.168.58.1 ClientMin:192.168.58.2 ClientMax:192.168.58.254 Broadcast:192.168.58.255 IsPrivate:true Interface:{IfaceName: IfaceIPv4: IfaceMTU:0 IfaceMAC:} reservation:0x169f85d0b988}
+I1207 16:43:33.371030  186011 network_create.go:125] attempt to create podman network minikube 192.168.58.0/24 with gateway 192.168.58.1 and MTU of 0 ...
+I1207 16:43:33.371047  186011 cli_runner.go:164] Run: podman network create --driver=bridge --subnet=192.168.58.0/24 --gateway=192.168.58.1 --label=created_by.minikube.sigs.k8s.io=true --label=name.minikube.sigs.k8s.io=minikube minikube
+I1207 16:43:33.403700  186011 network_create.go:109] podman network minikube 192.168.58.0/24 created
+I1207 16:43:33.403712  186011 kic.go:120] calculated static IP "192.168.58.2" for the "minikube" container
+I1207 16:43:33.403752  186011 cli_runner.go:164] Run: podman ps -a --format {{.Names}}
+I1207 16:43:33.434277  186011 cli_runner.go:164] Run: podman volume create minikube --label name.minikube.sigs.k8s.io=minikube --label created_by.minikube.sigs.k8s.io=true
+W1207 16:43:33.464896  186011 cli_runner.go:211] podman volume create minikube --label name.minikube.sigs.k8s.io=minikube --label created_by.minikube.sigs.k8s.io=true returned with exit code 125
+I1207 16:43:33.464913  186011 client.go:176] duration metric: took 248.821092ms to LocalClient.Create
+I1207 16:43:35.465633  186011 ssh_runner.go:194] Run: sh -c "df -h /var | awk 'NR==2{print $5}'"
+I1207 16:43:35.465659  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:35.495461  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+W1207 16:43:35.526352  186011 cli_runner.go:211] podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube returned with exit code 125
+I1207 16:43:35.526399  186011 retry.go:85] will retry after 200ms: new client: new client: Error creating new ssh host from driver: Error getting ssh port for driver: get ssh host-port: get port 22 for "minikube": podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube: exit status 125
+stdout:
+
+stderr:
+Error: no such container "minikube"
+I1207 16:43:35.727221  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:35.756763  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+W1207 16:43:35.787773  186011 cli_runner.go:211] podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube returned with exit code 125
+I1207 16:43:36.063023  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:36.093052  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+W1207 16:43:36.124168  186011 cli_runner.go:211] podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube returned with exit code 125
+I1207 16:43:36.578259  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:36.608807  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+W1207 16:43:36.639724  186011 cli_runner.go:211] podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube returned with exit code 125
+W1207 16:43:36.639749  186011 start.go:267] error running df -h /var: NewSession: new client: new client: Error creating new ssh host from driver: Error getting ssh port for driver: get ssh host-port: get port 22 for "minikube": podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube: exit status 125
+stdout:
+
+stderr:
+Error: no such container "minikube"
+
+W1207 16:43:36.639756  186011 start.go:234] error getting percentage of /var that is free: NewSession: new client: new client: Error creating new ssh host from driver: Error getting ssh port for driver: get ssh host-port: get port 22 for "minikube": podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube: exit status 125
+stdout:
+
+stderr:
+Error: no such container "minikube"
+I1207 16:43:36.639785  186011 ssh_runner.go:194] Run: sh -c "df -BG /var | awk 'NR==2{print $4}'"
+I1207 16:43:36.639801  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:36.670129  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+W1207 16:43:36.700477  186011 cli_runner.go:211] podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube returned with exit code 125
+I1207 16:43:37.018378  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:37.049074  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+W1207 16:43:37.080460  186011 cli_runner.go:211] podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube returned with exit code 125
+I1207 16:43:37.498407  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:37.528195  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+W1207 16:43:37.559024  186011 cli_runner.go:211] podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube returned with exit code 125
+I1207 16:43:38.335595  186011 cli_runner.go:164] Run: podman version --format {{.Version}}
+I1207 16:43:38.365921  186011 cli_runner.go:164] Run: podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube
+W1207 16:43:38.397036  186011 cli_runner.go:211] podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube returned with exit code 125
+W1207 16:43:38.397062  186011 start.go:282] error running df -BG /var: NewSession: new client: new client: Error creating new ssh host from driver: Error getting ssh port for driver: get ssh host-port: get port 22 for "minikube": podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube: exit status 125
+stdout:
+
+stderr:
+Error: no such container "minikube"
+
+W1207 16:43:38.397067  186011 start.go:239] error getting GiB of /var that is available: NewSession: new client: new client: Error creating new ssh host from driver: Error getting ssh port for driver: get ssh host-port: get port 22 for "minikube": podman container inspect -f "'{{(index (index .NetworkSettings.Ports "22/tcp") 0).HostPort}}'" minikube: exit status 125
+stdout:
+
+stderr:
+Error: no such container "minikube"
+I1207 16:43:38.397075  186011 start.go:127] duration metric: took 5.182792632s to createHost
+I1207 16:43:38.397080  186011 start.go:82] releasing machines lock for "minikube", held for 5.182855272s
+W1207 16:43:38.397123  186011 out.go:285] 😿  Failed to start podman container. Running "minikube delete" may fix it: creating host: create: creating: setting up container node: creating volume for minikube container: podman volume create minikube --label name.minikube.sigs.k8s.io=minikube --label created_by.minikube.sigs.k8s.io=true: exit status 125
+stdout:
+
+stderr:
+Error: volume with name minikube already exists: volume already exists
+
+I1207 16:43:38.400674  186011 out.go:203] 
+W1207 16:43:38.402108  186011 out.go:285] ❌  Exiting due to GUEST_PROVISION: error provisioning guest: Failed to start host: creating host: create: creating: setting up container node: creating volume for minikube container: podman volume create minikube --label name.minikube.sigs.k8s.io=minikube --label created_by.minikube.sigs.k8s.io=true: exit status 125
+stdout:
+
+stderr:
+Error: volume with name minikube already exists: volume already exists
+
+W1207 16:43:38.402118  186011 out.go:285] 
+W1207 16:43:38.402225  186011 out.go:308] [31m╭───────────────────────────────────────────────────────────────────────────────────────────╮[0m
+[31m│[0m                                                                                           [31m│[0m
+[31m│[0m    😿  If the above advice does not help, please let us know:                             [31m│[0m
+[31m│[0m    👉  https://github.com/kubernetes/minikube/issues/new/choose                           [31m│[0m
+[31m│[0m                                                                                           [31m│[0m
+[31m│[0m    Please run `minikube logs --file=logs.txt` and attach logs.txt to the GitHub issue.    [31m│[0m
+[31m│[0m                                                                                           [31m│[0m
+[31m╰───────────────────────────────────────────────────────────────────────────────────────────╯[0m
+I1207 16:43:38.404205  186011 out.go:203] 
+
+

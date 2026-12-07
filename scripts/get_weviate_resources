@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+function get-resources() {
+	local namespace="${NAMESPACE:-weaviate}"
+	local -a resources=(
+		configmaps
+		endpoints
+		events
+		namespaces
+		persistentvolumeclaims
+		persistentvolumes
+		pods
+		secrets
+		serviceaccounts
+		services
+		controllerrevisions
+		statefulsets
+		endpointslices
+		events
+		ipaddresses
+	)
+	for resource in "${resources[@]}"; do
+		echo "===== ${resource} ===="
+		kubectl get "${resource}" -n "${namespace}"
+	done
+}
+
+get-resources "${@}"

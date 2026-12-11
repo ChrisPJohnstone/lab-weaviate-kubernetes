@@ -985,7 +985,7 @@ modules:
   # https://github.com/weaviate/t2v-model2vec-models
   text2vec-model2vec:
     # Enable deployment of this module
-    enabled: false
+    enabled: true
 
     # You can set directly an inference URL of this module without deploying it with this release.
     # You can do so by setting a value for the `inferenceUrl` here AND by setting the `enable` to `false`

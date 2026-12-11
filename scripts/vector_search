@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+function vector-search() {
+	SCRIPT_PATH=$(readlink -f "${BASH_SOURCE[0]}")
+	SCRIPT_DIR=$(dirname "$SCRIPT_PATH")
+	source "${SCRIPT_DIR}/_cli"
+
+	local COLLECTION="${COLLECTION:-Question}"
+	if [[ "${#}" ]]; then
+		query="${*}"
+	else
+		query="What is the meaning of life"
+	fi
+	wcli query data \
+		--collection "${COLLECTION}" \
+		--search_type vector \
+		--query "${query}"
+}
+
+vector-search "${@}"

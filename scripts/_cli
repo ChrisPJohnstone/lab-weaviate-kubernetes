@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+function wcli() {
+	local config="${WEAVIATE_CLI_CONFIG:-weaviate-cli-config.json}"
+	weaviate-cli --config-file "${config}" "${@}"
+}

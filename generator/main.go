@@ -63,8 +63,8 @@ func main() {
 	if err != nil {
 		panic(err)
 	}
-	questions := client.Collections.Use(collectionName)
-	err = insertRecords(ctx, questions, &data.Object{Properties: map[string]any{
+	collection := client.Collections.Use(collectionName)
+	err = insertRecords(ctx, collection, &data.Object{Properties: map[string]any{
 		"question": "What is the meaning of life",
 		"answer":   "7",
 	}}, &data.Object{Properties: map[string]any{

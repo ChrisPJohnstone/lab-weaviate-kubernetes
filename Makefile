@@ -24,7 +24,7 @@ weaviate: cluster
 		--values "$(YAML_DIR)/helm-values.yaml"
 	sleep 10
 	kubectl -n $(NAMESPACE) wait "pod/weaviate-0" --for condition=ready \
-		--timeout 120s
+		--timeout 180s
 
 clean-weaviate:
 	helm uninstall "$(HELM_RELEASE_NAME)" --namespace "$(NAMESPACE)"

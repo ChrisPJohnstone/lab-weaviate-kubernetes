@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 function vector-search() {
-	SCRIPT_PATH=$(readlink -f "${BASH_SOURCE[0]}")
-	SCRIPT_DIR=$(dirname "$SCRIPT_PATH")
+	local SCRIPT_PATH=$(readlink -f "${BASH_SOURCE[0]}")
+	local SCRIPT_DIR=$(dirname "$SCRIPT_PATH")
 	source "${SCRIPT_DIR}/_cli"
 
 	local COLLECTION="${COLLECTION:-Question}"

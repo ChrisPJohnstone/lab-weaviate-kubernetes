@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
 function wcli() {
+	make port-forward > /dev/null &
+	PORT_FWD_PID=$!
+	trap 'kill "$PORT_FWD_PID" 2>/dev/null' EXIT
+
 	local config="${WEAVIATE_CLI_CONFIG:-weaviate-cli-config.json}"
 	weaviate-cli --config-file "${config}" "${@}"
 }

@@ -35,10 +35,6 @@ This was originally supposed to support two paths for deployment
   [[ -z "${VIRTUAL_ENV}" ]] && source .venv/bin/activate
   pip install weaviate-cli
   ```
-- Run port forwarding - this needs to be running so requires a second terminal
-  ```sh
-  make port-forward
-  ```
 - Get list of collections
   ```sh
   ./scripts/get_collections

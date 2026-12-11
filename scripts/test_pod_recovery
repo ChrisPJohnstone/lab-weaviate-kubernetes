@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+function test-pod-recovery() {
+	local SCRIPT_PATH=$(readlink -f "${BASH_SOURCE[0]}")
+	local SCRIPT_DIR=$(dirname "$SCRIPT_PATH")
+	source "${SCRIPT_DIR}/_cli"
+	
+	local NAMESPACE="${NAMESPACE:-weaviate}"
+	kubectl -n "${NAMESPACE}" exec weaviate-0 -- \
+		sh -c 'rm -rf /var/lib/weaviate/*'
+	kubectl -n "${NAMESPACE}" delete pod weaviate-0 
+	kubectl -n "${NAMESPACE}" wait pod/weaviate-0 --for condition=ready \
+		--timeout 120s
+
+	local COLLECTION="${COLLECTION:-Question}"
+	local PROPERTIES="${PROPERTIES:-question, answer}"
+	wcli query data \
+		--collection "${COLLECTION}" \
+		--properties "${PROPERTIES}"
+}
+
+test-pod-recovery "${@}"

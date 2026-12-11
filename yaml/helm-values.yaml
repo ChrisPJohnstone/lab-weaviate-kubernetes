@@ -17,14 +17,14 @@ image:
 # example setting the nofile limit
 command: ["/bin/weaviate"]
 args:
-  - '--host'
-  - '0.0.0.0'
-  - '--port'
-  - '8080'
-  - '--scheme'
-  - 'http'
-  - '--config-file'
-  - '/weaviate-config/conf.yaml'
+  - "--host"
+  - "0.0.0.0"
+  - "--port"
+  - "8080"
+  - "--scheme"
+  - "http"
+  - "--config-file"
+  - "/weaviate-config/conf.yaml"
   - --read-timeout=60s
   - --write-timeout=60s
 
@@ -36,7 +36,6 @@ args:
 # args:
 #   - "-c"
 #   - "ulimit -n 65535 && /bin/weaviate --host 0.0.0.0 --port 8080 --scheme http --config-file /weaviate-config/conf.yaml"
-
 
 # it is possible to change the sysctl's 'vm.max_map_count' using initContainer for Weaviate,
 # the init Container runs before Weaviate Container and sets the value for the WHOLE node
@@ -238,7 +237,6 @@ readinessProbe:
   successThreshold: 1
   timeoutSeconds: 3
 
-
 terminationGracePeriodSeconds: 600
 
 # Weaviate Config
@@ -400,7 +398,6 @@ env:
   # config, it can't be revoked via API AuthZ calls.
   # AUTHORIZATION_VIEWER_USERS: "viewer-user"
 
-
 envSecrets:
   # create a Kubernetes secret with AUTHENTICATION_APIKEY_ALLOWED_KEYS key and its respective value
   # AUTHENTICATION_APIKEY_ALLOWED_KEYS: name-of-the-k8s-secret-containing-the-comma-separated-api-keys
@@ -457,7 +454,6 @@ offload:
     envSecrets: {}
     #   AWS_ACCESS_KEY_ID: name-of-the-k8s-secret-containing-the-key-id
     #   AWS_SECRET_ACCESS_KEY: name-of-the-k8s-secret-containing-the-key
-
 
 # Configure usage metrics providers
 usage:
@@ -612,7 +608,6 @@ backups:
     #   AZURE_STORAGE_KEY: name-of-the-k8s-secret-containing-account-key
     #   AZURE_STORAGE_CONNECTION_STRING: name-of-the-k8s-secret-containing-connection-string
 
-
 # Configure collection export
 collectionExport:
   enabled: false
@@ -634,13 +629,11 @@ collectionExport:
 # An inference/vectorizer module is not required, you can also run without any
 # modules and import your own vectors.
 modules:
-
   # The text2vec-contextionary module uses a fastText-based vector-space to
   # derive vector embeddings for your objects. It is very efficient on CPUs,
   # but in some situations it cannot reach the same level of accuracy as
   # transformers-based models.
   text2vec-contextionary:
-
     # Enable deployment of this module
     enabled: false
 
@@ -699,7 +692,6 @@ modules:
   # sentence's context. It is very slow on CPUs and should run with
   # CUDA-enabled GPUs for optimal performance.
   text2vec-transformers:
-
     # Enable deployment of this module
     enabled: false
 
@@ -907,7 +899,7 @@ modules:
           #   enable if running with CUDA support
           #   nvidia.com/gpu: 1
 
-                # security Context for the Transformers Pods. The configurations are the same as setting them
+          # security Context for the Transformers Pods. The configurations are the same as setting them
         # as described here: https://kubernetes.io/docs/tasks/configure-pod-container/security-context/
         # applies to passageQueryService below
         securityContext: {}
@@ -934,7 +926,6 @@ modules:
   # If you want to run a different model that published ones you can follow the
   # tutorial from here on how to create such a container: https://github.com/weaviate/t2v-gpt4all-models
   text2vec-gpt4all:
-
     # Enable deployment of this module
     enabled: false
 
@@ -993,7 +984,6 @@ modules:
   # More information about the project can be found here:
   # https://github.com/weaviate/t2v-model2vec-models
   text2vec-model2vec:
-
     # Enable deployment of this module
     enabled: false
 
@@ -1054,15 +1044,14 @@ modules:
   # More information about OpenAI Embeddings API can be found here:
   # https://beta.openai.com/docs/guides/embeddings/what-are-embeddings
   text2vec-openai:
-
     # enable if you want to use OpenAI module
     enabled: false
 
     # Set your OpenAI API Key to be passed to Weaviate pod as
     # an environment variable. You can set either the OpenAI's Service API key
     # OR the Azure OpenAI's Service Key. Note that you cannot set both of the at the same time.
-    apiKey: ''
-    azureApiKey: ''
+    apiKey: ""
+    azureApiKey: ""
 
   # The text2vec-huggingface module uses HuggingFace API
   # to dynamically compute vector embeddings based on the
@@ -1070,26 +1059,24 @@ modules:
   # More information about HuggingFace API can be found here:
   # https://huggingface.co/docs/api-inference/detailed_parameters#feature-extraction-task
   text2vec-huggingface:
-
     # enable if you want to use HuggingFace module
     enabled: false
 
     # Set your HuggingFace API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The text2vec-cohere module uses Cohere API
   # to dynamically compute vector embeddings based on the
   # sentence's context.
   # More information about Cohere API can be found here: https://docs.cohere.ai/
   text2vec-cohere:
-
     # enable if you want to use Cohere module
     enabled: false
 
     # Set your Cohere API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The text2vec-google module uses Google Embeddings API
   # to dynamically compute vector embeddings based on the
@@ -1097,25 +1084,23 @@ modules:
   # More information about Google Embeddings API can be found here:
   # https://developers.generativeai.google/
   text2vec-google:
-
     # enable if you want to use Google module
     enabled: false
 
     # Set your Google API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # Deprecated setting, please use text2vec-google instead
   #
   # This setting will be removed with charts version 20.
   text2vec-palm:
-
     # enable if you want to use Google PaLM module
     enabled: false
 
     # Set your Google PaLM API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The text2vec-jinaai module uses JinaAI Embeddings API
   # to dynamically compute vector embeddings based on the
@@ -1123,25 +1108,23 @@ modules:
   # More information about JinaAI Embeddings API can be found here:
   # https://jina.ai/embeddings
   text2vec-jinaai:
-
     # enable if you want to use JinaAI module
     enabled: false
 
     # Set your JinaAI API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # Deprecated setting, please use text2multivec-jinaai instead
   #
   # This setting will be removed with charts version 20.
   text2colbert-jinaai:
-
     # enable if you want to use JinaAI module
     enabled: false
 
     # Set your JinaAI API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The text2multivec-jinaai module uses JinaAI Embeddings API
   # to dynamically compute ColBERT embeddings based on the
@@ -1149,30 +1132,27 @@ modules:
   # More information about JinaAI Embeddings API can be found here:
   # https://jina.ai/embeddings
   text2multivec-jinaai:
-
     # enable if you want to use JinaAI module
     enabled: false
 
     # Set your JinaAI API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The multi2multivec-jinaai module uses JinaAI Embeddings API
   # to dynamically compute ColBERT embeddings.
   # More information about JinaAI Embeddings API can be found here:
   # https://jina.ai/embeddings
   multi2multivec-jinaai:
-
     # enable if you want to use JinaAI module
     enabled: false
 
     # Set your JinaAI API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The ref2vec-centroid module
   ref2vec-centroid:
-
     # enable if you want to use Centroid module
     enabled: false
 
@@ -1181,7 +1161,6 @@ modules:
   # sentence's context.
   # More information about AWS Bedrock service can be found here: https://docs.aws.amazon.com/bedrock/
   text2vec-aws:
-
     # enable if you want to use AWS module
     enabled: false
 
@@ -1208,13 +1187,12 @@ modules:
   # More information about VoaygeAI Embeddings API can be found here:
   # https://www.voyageai.com/
   text2vec-voyageai:
-
     # enable if you want to use VoaygeAI module
     enabled: false
 
     # Set your VoaygeAI API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The text2vec-ollama module uses Ollama Embeddings API
   # to dynamically compute vector embeddings based on the
@@ -1226,7 +1204,6 @@ modules:
   # More about this configuration can be found here:
   # https://weaviate.io/developers/weaviate/modules/retriever-vectorizer-modules/text2vec-ollama#ollama-endpoint
   text2vec-ollama:
-
     # enable if you want to use Ollama module
     enabled: false
 
@@ -1236,25 +1213,23 @@ modules:
   # More information about OctoAI Embeddings API can be found here:
   # https://octo.ai/docs/text-gen-solution/getting-started
   text2vec-octoai:
-
     # enable if you want to use OctoAI module
     enabled: false
 
     # Set your OctoAI API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The text2vec-mistral module uses MISTRAL AI Embeddings API
   # More information about MISTRAL AI's Embeddings API can be found here:
   # https://docs.mistral.ai/api/#operation/createEmbedding
   text2vec-mistral:
-
     # enable if you want to use MISTRAL AI module
     enabled: false
 
     # Set your MISTRAL API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The text2vec-databricks module uses Databricks Embeddings API
   # to dynamically compute vector embeddings based on the
@@ -1262,13 +1237,12 @@ modules:
   # More information about Databricks Embeddings API can be found here:
   # https://docs.databricks.com/en/machine-learning/foundation-models/api-reference.html#embedding-task
   text2vec-databricks:
-
     # enable if you want to use Databricks module
     enabled: false
 
     # Set your Databricks Token to be passed to Weaviate pod as
     # an environment variable
-    token: ''
+    token: ""
 
   # The text2vec-nvidia module uses NVIDIA API
   # to dynamically compute vector embeddings based on the
@@ -1276,26 +1250,24 @@ modules:
   # More information about NVIDIA's API can be found here:
   # https://docs.api.nvidia.com/nim/reference/retrieval-apis
   text2vec-nvidia:
-
     # enable if you want to use NVIDIA text2vec module
     enabled: false
 
     # Set your NVIDIA API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The text2vec-morph module uses Morph Embeddings API
   # to dynamically compute vector embeddings.
   # More information about morph Embeddings API can be found here:
   # https://docs.morphllm.com/quickstart
   text2vec-morph:
-
     # enable if you want to use morph module
     enabled: false
 
     # Set your Morph API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The text2vec-digitalocean module uses DigitalOcean Embeddings API
   # to dynamically compute vector embeddings based on the
@@ -1303,19 +1275,17 @@ modules:
   # More information about DigitalOcean Embeddings API can be found here:
   # https://docs.digitalocean.com/products/gradient-ai-platform/
   text2vec-digitalocean:
-
     # enable if you want to use DigitalOcean module
     enabled: false
 
     # Set your DigitalOcean API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The multi2vec-clip modules uses CLIP transformers to vectorize both images
   # and text in the same vector space. It is typically slow(er) on CPUs and should
   # run with CUDA-enabled GPUs for optimal performance.
   multi2vec-clip:
-
     # Enable deployment of this module
     enabled: false
 
@@ -1389,7 +1359,6 @@ modules:
   # It is possible to create your own version of this module by following the instructions here:
   #   https://github.com/weaviate/multi2vec-bind-inference
   multi2vec-bind:
-
     # Enable deployment of this module
     enabled: false
 
@@ -1458,82 +1427,75 @@ modules:
   # More information about Google Embeddings API can be found here:
   # https://cloud.google.com/vertex-ai/generative-ai/docs/embeddings/get-multimodal-embeddings
   multi2vec-google:
-
     # enable if you want to use Google Multimodal module
     enabled: false
 
     # Set your Google API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # Deprecated setting, please use multi2vec-google instead
   #
   # This setting will be removed with charts version 20.
   multi2vec-palm:
-
     # enable if you want to use Google Multimodal PaLM module
     enabled: false
 
     # Set your Google PaLM API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The multi2vec-cohere module uses Cohere API
   # to dynamically compute vector embeddings.
   # More information about Cohere API can be found here: https://docs.cohere.ai/
   multi2vec-cohere:
-
     # enable if you want to use Cohere module
     enabled: false
 
     # Set your Cohere API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The multi2vec-jinaai module uses JinaAI Embeddings API
   # to dynamically compute vector embeddings.
   # More information about JinaAI Embeddings API can be found here:
   # https://jina.ai/embeddings
   multi2vec-jinaai:
-
     # enable if you want to use JinaAI module
     enabled: false
 
     # Set your JinaAI API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The multi2vec-voyageai module uses VoaygeAI Multi Modal Embeddings API
   # to dynamically compute vector embeddings.
   # More information about VoaygeAI Embeddings API can be found here:
   # https://www.voyageai.com/
   multi2vec-voyageai:
-
     # enable if you want to use VoaygeAI module
     enabled: false
 
     # Set your VoaygeAI API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The multi2vec-nvidia module uses NVIDIA API
   # to dynamically compute vector embeddings.
   # More information about NVIDIA's API can be found here:
   # https://docs.api.nvidia.com/nim/reference/retrieval-apis
   multi2vec-nvidia:
-
     # enable if you want to use NVIDIA multi2vec module
     enabled: false
 
     # Set your NVIDIA API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The multi2vec-aws module uses AWS Bedrock service
   # to dynamically compute vector embeddings.
   # More information about AWS Bedrock service can be found here: https://docs.aws.amazon.com/bedrock/
   multi2vec-aws:
-
     # enable if you want to use AWS module
     enabled: false
 
@@ -1557,7 +1519,6 @@ modules:
   # The qna-transformers module uses neural networks, such as BERT,
   # DistilBERT, to find an answer in text to a given question
   qna-transformers:
-
     # Enable deployment of this module
     enabled: false
 
@@ -1631,72 +1592,66 @@ modules:
   # More information about OpenAI Completions API can be found here:
   # https://beta.openai.com/docs/api-reference/completions
   qna-openai:
-
     # enable if you want to use OpenAI module
     enabled: false
 
     # Set your OpenAI API Key to be passed to Weaviate pod as
     # an environment variable. You can set either the OpenAI's Service API key
     # OR the Azure OpenAI's Service Key. Note that you cannot set both of the at the same time.
-    apiKey: ''
-    azureApiKey: ''
+    apiKey: ""
+    azureApiKey: ""
 
   # The generative-openai module uses OpenAI Completions API
   # along with text-davinci-003 model to behave as ChatGPT.
   # More information about OpenAI Completions API can be found here:
   # https://beta.openai.com/docs/api-reference/completions
   generative-openai:
-
     # enable if you want to use OpenAI module
     enabled: false
 
     # Set your OpenAI API Key to be passed to Weaviate pod as
     # an environment variable. You can set either the OpenAI's Service API key
     # OR the Azure OpenAI's Service Key. Note that you cannot set both of the at the same time.
-    apiKey: ''
-    azureApiKey: ''
+    apiKey: ""
+    azureApiKey: ""
 
   # The generative-cohere module uses Cohere Generate API
   # More information about Cohere's Generate API can be found here:
   # https://docs.cohere.com/reference/generate
   generative-cohere:
-
     # enable if you want to use Cohere generative module
     enabled: false
 
     # Set your Cohere API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The generative-google module uses Google API.
   # More information about Google API can be found here:
   # https://developers.generativeai.google/
   generative-google:
-
     # enable if you want to use Google module
     enabled: false
 
     # Set your Google API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # Deprecated setting, please use generative-google instead
   #
   # This setting will be removed with charts version 20.
   generative-palm:
-
     # enable if you want to use Google PaLM module
     enabled: false
 
     # Set your Google PaLM API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The generative-aws module uses AWS Bedrock service.
   # More information about AWS Bedrock service can be found here:
   # https://docs.aws.amazon.com/bedrock/
   generative-aws:
-
     # enable if you want to use AWS module
     enabled: false
 
@@ -1721,25 +1676,23 @@ modules:
   # More information about Anyscale API can be found here:
   # https://docs.anyscale.com/endpoints/overview
   generative-anyscale:
-
     # enable if you want to use Anyscale module
     enabled: false
 
     # Set your Anyscale API Key to be passed to Weaviate pod as
     # an environment variable.
-    apiKey: ''
+    apiKey: ""
 
   # The generative-mistral module uses MISTRAL AI Generative API
   # More information about MISTRAL AI's Generative API can be found here:
   # https://docs.mistral.ai/
   generative-mistral:
-
     # enable if you want to use MISTRAL AI generative module
     enabled: false
 
     # Set your MISTRAL API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The generative-ollama module uses Ollama Generate API
   # More information about Ollama's Generate API can be found here:
@@ -1749,7 +1702,6 @@ modules:
   # More about this configuration can be found here:
   # https://weaviate.io/developers/weaviate/modules/reader-generator-modules/generative-ollama#ollama-endpoint
   generative-ollama:
-
     # enable if you want to use Ollama module
     enabled: false
 
@@ -1757,104 +1709,95 @@ modules:
   # More information about OctoAI API can be found here:
   # https://octo.ai/docs/text-gen-solution/getting-started
   generative-octoai:
-
     # enable if you want to use OctoAI module
     enabled: false
 
     # Set your OctoAI API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The generative-anthropic module uses Anthropic API.
   # More information about Anthropic API can be found here:
   # https://docs.anthropic.com/en/api/getting-started
   generative-anthropic:
-
     # enable if you want to use Anthropic module
     enabled: false
 
     # Set your Anthropic API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The generative-friendliai module uses FriendliAI API.
   # More information about FriendliAI API can be found here:
   # https://docs.friendli.ai/openapi/create-chat-completions
   generative-friendliai:
-
     # enable if you want to use FriendliAI module
     enabled: false
 
     # Set your FriendliAI Token to be passed to Weaviate pod as
     # an environment variable
-    token: ''
+    token: ""
 
   # The generative-databricks module uses Databricks API.
   # More information about Databricks API can be found here:
   # https://docs.databricks.com/en/machine-learning/foundation-models/api-reference.html#completion-task
   generative-databricks:
-
     # enable if you want to use Databricks module
     enabled: false
 
     # Set your Databricks Token to be passed to Weaviate pod as
     # an environment variable
-    token: ''
+    token: ""
 
   # The generative-nvidia module uses NVIDIA API
   # More information about NVIDIA's API can be found here:
   # https://docs.api.nvidia.com/nim/reference/llm-apis
   generative-nvidia:
-
     # enable if you want to use NVIDIA generative module
     enabled: false
 
     # Set your NVIDIA API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The generative-xai module uses xAI API
   # More information about xAI's API can be found here:
   # https://docs.x.ai/docs/overview
   generative-xai:
-
     # enable if you want to use xAI generative module
     enabled: false
 
     # Set your xAI API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The generative-contextualai module uses Contextual AI API
   # More information about Contextual AI's API can be found here:
   # https://docs.contextual.ai/api-reference/generate/generate
   generative-contextualai:
-
     # enable if you want to use contextualai generative module
     enabled: false
 
     # Set your Contextual AI API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The generative-digitalocean module uses the DigitalOcean Gradient AI
   # serverless inference API.
   # More information about DigitalOcean Gradient AI can be found here:
   # https://docs.digitalocean.com/products/gradient-ai-platform/
   generative-digitalocean:
-
     # enable if you want to use DigitalOcean generative module
     enabled: false
 
     # Set your DigitalOcean API Key to be passed to Weaviate pod as
     # an environment variable. It shares the weaviate-digitalocean secret
     # with text2vec-digitalocean, so set the same key on both modules.
-    apiKey: ''
+    apiKey: ""
 
   # The img2vec-neural module uses neural networks, to generate
   # a vector representation of the image
   img2vec-neural:
-
     # Enable deployment of this module
     enabled: false
 
@@ -1927,39 +1870,36 @@ modules:
   # of the query with each of the initial search results.
   # More information about Cohere API can be found here: https://docs.cohere.com/docs/rerank-guide
   reranker-cohere:
-
     # enable if you want to use Cohere rerank module
     enabled: false
 
     # Set your Cohere API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The reranker-voyageai module uses VoaygeAI API
   # to dynamically compute a score for the relevance
   # of the query with each of the initial search results.
   # More information about Cohere API can be found here: https://www.voyageai.com/
   reranker-voyageai:
-
     # enable if you want to use VoaygeAI module
     enabled: false
 
     # Set your VoaygeAI API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The reranker-jinaai module uses JinaAI API
   # to dynamically compute a score for the relevance
   # of the query with each of the initial search results.
   # More information about JinaAI API can be found here: https://jina.ai/reranker
   reranker-jinaai:
-
     # enable if you want to use JinaAI module
     enabled: false
 
     # Set your JinaAI API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The reranker-nvidia module uses NVIDIA API
   # to dynamically compute a score for the relevance
@@ -1967,13 +1907,12 @@ modules:
   # More information about NVIDIA's API can be found here:
   # https://docs.api.nvidia.com/nim/reference/retrieval-apis
   reranker-nvidia:
-
     # enable if you want to use NVIDIA reranker module
     enabled: false
 
     # Set your NVIDIA API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The reranker-contextualai module uses Contextual AI API
   # to dynamically compute a score for the relevance
@@ -1981,46 +1920,42 @@ modules:
   # More information about Contextual AI's API can be found here:
   # https://docs.api.nvidia.com/nim/reference/retrieval-apis
   reranker-contextualai:
-
     # enable if you want to use Contextual AI reranker module
     enabled: false
 
     # Set your Contextual AI API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The reranker-typesafeai module uses TypeSafe AI's Jev decision model
   # to score how well each of the initial search results matches the query.
   # More information about TypeSafe AI's API can be found here:
   # https://docs.typesafe.ai/
   reranker-typesafeai:
-
     # enable if you want to use TypeSafe AI reranker module
     enabled: false
 
     # Set your TypeSafe AI API Key to be passed to Weaviate pod as
     # an environment variable
-    apiKey: ''
+    apiKey: ""
 
   # The reranker-openai module uses OpenAI's Decisions API
   # to score how well each of the initial search results matches the query.
   # More information about OpenAI's API can be found here:
   # https://platform.openai.com/docs/api-reference
   reranker-openai:
-
     # enable if you want to use OpenAI reranker module
     enabled: false
 
     # Set your OpenAI API Key to be passed to Weaviate pod as
     # an environment variable. All enabled OpenAI modules must use the same key.
-    apiKey: ''
+    apiKey: ""
 
   # The reranker-transformers module uses Cross-Encoders for
   # sentence pair scoring and sentence pair classification tasks.
   # More information about Cross-Encoders can be found here:
   # https://www.sbert.net/examples/applications/cross-encoder/README.html
   reranker-transformers:
-
     # Enable deployment of this module
     enabled: false
 
@@ -2092,7 +2027,6 @@ modules:
   # The text-spellcheck module uses spellchecker library to check
   # misspellings in a given text
   text-spellcheck:
-
     # Enable deployment of this module
     enabled: false
 
@@ -2149,7 +2083,6 @@ modules:
   # The ner-transformers module uses spellchecker library to check
   # misspellings in a given text
   ner-transformers:
-
     # Enable deployment of this module
     enabled: false
 
@@ -2222,7 +2155,6 @@ modules:
 
   # The sum-transformers module makes result texts summarizations
   sum-transformers:
-
     # Enable deployment of this module
     enabled: false
 
@@ -2302,7 +2234,7 @@ modules:
 # values.yaml will be ignored when defining a custom config map.
 custom_config_map:
   enabled: false
-  name: 'custom-config'
+  name: "custom-config"
 
 # runtime_overrides is a way to override some weaviate configs during runtime without needing pod restarts.
 runtime_overrides:
@@ -2421,4 +2353,3 @@ podDisruptionBudgets:
     spec:
       minAvailable: 1
       # maxUnavailable: 0
-
